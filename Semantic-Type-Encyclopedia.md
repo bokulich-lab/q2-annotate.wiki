@@ -8,6 +8,7 @@ Genomic data organized by sample.
 - [`SampleData[MAGs]`](./sample_data_mags.md)
 - [`SampleData[Contigs]`](./sample_data_contigs.md)
 
+> Everything bellow here will be edited later
 ## SampleData
 ### BLAST6
 TODO: Description
