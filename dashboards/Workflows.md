@@ -1,6 +1,6 @@
 # Workflows
 
-- [Generate MAGs from reads](../workflows/Generate%20MAGs%20from%20Reads.md)
+- [Generate MAGs from reads](https://github.com/bokulich-lab/q2-moshpit/wiki/Generate-MAGs-from-Reads)
 - [MAG quality control]()
 - [Annotate MAGs or contigs]()
 - [Predict genes from MAGs]()
