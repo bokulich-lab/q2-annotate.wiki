@@ -40,7 +40,7 @@ plugin: we will use the `MEGAHIT` assembler in this tutorial - feel free to try 
 qiime assembly assemble-megahit \
   --i-seqs reads/reads.qza \
   --p-presets meta-sensitive \
-  --p-num-cpu-threads 8 \
+  --p-num-cpu-threads 1 \
   --o-contigs contigs.qza \
   --verbose
 ```
