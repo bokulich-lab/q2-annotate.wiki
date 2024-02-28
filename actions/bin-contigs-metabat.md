@@ -8,7 +8,7 @@ This method uses MetaBAT 2 to bin provided contigs into MAGs.
 - `alignment-maps` (`SampleData[AlignmentMap]`): Reads-to-contig alignment maps.
 
 ## Outputs
-- `mags` ([`SampleData[MAGs]`](./sample_data_mags.md)): The resulting MAGs.
+- `mags` ([`SampleData[MAGs]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BMAGs%5D)): The resulting MAGs.
 - `contig-map` (`FeatureMap[MAGtoContigs]`): Mapping of MAG identifiers to the contig identifiers contained in each MAG.
 - `unbinned-contigs` ([`SampleData[Contigs % Properties('unbinned')]`](./sample_data_contigs.md)): Contigs that were not binned into any MAG.
 
