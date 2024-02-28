@@ -1,5 +1,4 @@
-# `bin-contigs-metabat`
-This method uses MetaBAT 2 to bin provided contigs into MAGs. 
+This method uses MetaBAT 2 to bin contigs into MAGs. 
 
 > For the full description of the action's inputs, outputs and parameters run `qiime moshpit bin-contigs-metabat --help` in the terminal.
 
