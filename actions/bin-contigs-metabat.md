@@ -4,7 +4,7 @@ This method uses MetaBAT 2 to bin provided contigs into MAGs.
 > For the full description of the action's inputs, outputs and parameters run `qiime moshpit bin-contigs-metabat --help` in the terminal.
 
 ## Inputs
-- `contigs` ([`SampleData[Contigs]`](./sample_data_contigs.md)): Contigs to be binned.
+- `contigs` ([`SampleData[Contigs]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BContigs%5D)): Contigs to be binned.
 - `alignment-maps` (`SampleData[AlignmentMap]`): Reads-to-contig alignment maps.
 
 ## Outputs
