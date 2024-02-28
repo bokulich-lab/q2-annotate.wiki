@@ -1,4 +1,4 @@
-TODO: Some info about tutorials here...
+Welcome to `q2-moshpit` tutorials! Below you will find links to tutorials for different use cases.
 
 - [Generate MAGs from Reads](https://github.com/bokulich-lab/q2-moshpit/wiki/Generate-MAGs-from-Reads)
 - [MAG Quality Control](https://github.com/bokulich-lab/q2-moshpit/wiki/MAG-Quality-Control)
