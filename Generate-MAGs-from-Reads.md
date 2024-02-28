@@ -34,7 +34,7 @@ qiime assembly generate-reads \
 We can use the simulated reads to perform metagenome assembly. There are two assemblers available in the [q2-assembly](https://github.com/bokulich-lab/q2-assembly)
 plugin: we will use the `MEGAHIT` assembler in this tutorial - feel free to try out the `MetaSPAdes` assembler though.
 
-> Estimated runtime: 47 minutes
+> Estimated runtime: 6 hours and 23 minutes
 
 ```shell
 qiime assembly assemble-megahit \
