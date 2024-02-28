@@ -10,7 +10,7 @@ To simulate reads, we can use the `generate-reads` command from the [q2-assembly
 We can specify how many samples should be generated with home many reads, and which abundance distributions. 
 For now, let's simulate 3 samples with 20000 reads (uniform abundance distribution for 3 random genomes):
 
-> Estimated runtime: ?? minutes
+> Estimated runtime: 9 minutes
 
 ```shell
 # Download genomes
@@ -21,10 +21,10 @@ curl -L -o genomes.qza https://github.com/bokulich-lab/q2-moshpit/wiki/genomes.q
 qiime assembly generate-reads \
   --i-genomes genomes.qza \
   --p-sample-names sample1 sample2 sample3 \
-  --p-n-reads 2000000 \
+  --p-n-reads 500000 \
   --p-abundance uniform \
   --p-n-genomes 3 \
-  --p-cpus 10 \
+  --p-cpus 8 \
   --output-dir reads \
   --verbose
 ```
