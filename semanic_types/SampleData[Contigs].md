@@ -1,4 +1,3 @@
-# `SampleData[Contigs]`
 Artifact containing contigs, organized as one FASTA file per sample. Contigs are contiguous sequences of DNA that are assembled from overlapping reads.
 
 ## Artifact Format

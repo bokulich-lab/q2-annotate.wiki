@@ -1,4 +1,3 @@
-# `SampleData[MAGs]`
 `SampleData[MAGs]` represents artifacts containing MAGs, organized by sample in folders. Individual MAGs are `DNAFASTAFormat` files. The MANIFEST is a table specifying the relationship MAGs and samples.
 
 ## Artifact Format

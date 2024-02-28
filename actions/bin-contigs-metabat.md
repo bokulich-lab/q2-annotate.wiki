@@ -4,13 +4,13 @@ This method uses MetaBAT 2 to bin provided contigs into MAGs.
 > For the full description of the action's inputs, outputs and parameters run `qiime moshpit bin-contigs-metabat --help` in the terminal.
 
 ## Inputs
-- `contigs`: Contigs to be binned. (format: [`SampleData[Contigs]`](./sample_data_contigs.md))
-- `alignment-maps` Reads-to-contig alignment maps. (format: `SampleData[AlignmentMap]`)
+- `contigs` ([`SampleData[Contigs]`](./sample_data_contigs.md)): Contigs to be binned.
+- `alignment-maps` (`SampleData[AlignmentMap]`): Reads-to-contig alignment maps.
 
 ## Outputs
-- `mags`: The resulting MAGs. (format: [`SampleData[MAGs]`](./sample_data_mags.md))
-- `contig-map`: Mapping of MAG identifiers to the contig identifiers contained in each MAG. (format: `FeatureMap[MAGtoContigs]`)
-- `unbinned-contigs`: Contigs that were not binned into any MAG. (format: [`SampleData[Contigs % Properties('unbinned')]`](./sample_data_contigs.md))
+- `mags` ([`SampleData[MAGs]`](./sample_data_mags.md)): The resulting MAGs.
+- `contig-map` (`FeatureMap[MAGtoContigs]`): Mapping of MAG identifiers to the contig identifiers contained in each MAG.
+- `unbinned-contigs` ([`SampleData[Contigs % Properties('unbinned')]`](./sample_data_contigs.md)): Contigs that were not binned into any MAG.
 
 
 ## Citation

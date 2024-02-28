@@ -1,4 +1,3 @@
-### MAG quality control
 We can now use the `evaluate-bins` action from [q2-moshpit](https://github.com/bokulich-lab/q2-moshpit) to evaluate 
 the quality of the generated MAGs. This action uses CheckM to estimate the completeness and contamination of the 
 generated MAGs. Before we can run the evaluation itself, we need to download the CheckM database first:
