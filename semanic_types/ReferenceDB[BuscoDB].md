@@ -77,11 +77,25 @@ class BuscoDatabaseDirFmt(model.DirectoryFormat):
 ```
 
 ## Expected Folder Structure
-```bash
+```shell
 data
-├── <sample_id>_contigs.fa
-⋮
-└── <sample_id>_contigs.fa
+└── busco_downloads
+    ├── lineages
+    │   ├── lineage_1
+    │   │   ├── hmms
+    │   │   ├── lengths_cutoff
+    │   │   ├── ancestral
+    │   │   ├── ancestral_variants
+    │   │   ├── dataset.cfg
+    │   │   ├── links_to_<dataset_version>.txt
+    │   │   ├── refseq_db.faa.gz
+    │   │   ├── refseq_db.faa.gz.md5
+    │   │   ├── scores_cutoff
+    │   │   └── info
+    │   ⋮
+    │   └── lineage_i
+    │       ⋮
+    └── placement_files
 ```
 
 ## Where to find `ReferenceDB[BUSCO]`
@@ -89,7 +103,7 @@ data
 - Actions in `q2-moshpit` that have this semantic type:
 
 ### As Input
-- `qiime moshpit fetch-busco-db` # TODO: Link to md page
+- [`qiime moshpit fetch-busco-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90busco%E2%80%90db)
 
 ### As Output
-- `qiime moshpit evaluate-busco` # TODO: Link to md page
+- [`qiime moshpit evaluate-busco`](https://github.com/bokulich-lab/q2-moshpit/wiki/evaluate%E2%80%90busco)
