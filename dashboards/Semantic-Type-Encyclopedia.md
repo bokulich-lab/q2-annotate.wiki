@@ -5,7 +5,7 @@ Bellow we list some semantic types that are specially relevant to `q2-moshpit`.
 ## `SampleData`
 Genomic data organized by sample.
 
-- [`SampleData[MAGs]`](./sample_data_mags.md)
+- [`SampleData[MAGs]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BMAGs%5D)
 - [`SampleData[Contigs]`](./sample_data_contigs.md)
 
 > Everything bellow here will be edited later
