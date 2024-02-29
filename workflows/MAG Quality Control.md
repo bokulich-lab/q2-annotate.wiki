@@ -3,7 +3,7 @@ Once you have an qiime artifact containing you MAGs (e.g. `mags.qza`) you can us
 > You can find out more about how to generate a `mags.qza` artifact in the [Generate MAGs from Reads tutorial](https://github.com/bokulich-lab/q2-moshpit/wiki/Generate-MAGs-from-Reads)
 
 ## Evaluate MAGs with BUSCO
-First we need to download the busco database. We can do so using the `fetch-busco-db` (TODO: link to `fetch-busco-db` action) action from `q2-moshpit`. The following command will download the busco lineage datasets for all prokaryotes.
+First we need to download the busco database. We can do so using the [`fetch-busco-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90busco%E2%80%90db) action from `q2-moshpit`. The following command will download the busco lineage datasets for all prokaryotes.
 
 > Estimated runtime: 45 minutes
 ```shell
@@ -15,7 +15,7 @@ qiime moshpit fetch-busco-db \
   --verbose
 ```
 
-Then we can run busco using the `evaluate-busco` (TODO: link to `evaluate-busco` action) action. We assume here that you have a valid [`SampleData[MAGs]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BMAGs%5D) artifact (named `mags.qza`) to use as input.
+Then we can run busco using the [`evaluate-busco`](https://github.com/bokulich-lab/q2-moshpit/wiki/evaluate%E2%80%90busco) action. We assume here that you have a valid [`SampleData[MAGs]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BMAGs%5D) artifact (named `mags.qza`) to use as input.
 
 > Estimated runtime: 1.5 minutes
 ```shell

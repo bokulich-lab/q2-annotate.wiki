@@ -4,7 +4,7 @@ This action uses BUSCO (Benchmarking Universal Single-Copy Ortholog assessment t
 
 ## Inputs
 - `bins` ([`SampleData[Contigs]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BContigs%5D)): MAGs to be analyzed.
-- `busco-db` ([`ReferenceDB[BUSCO]`](TODO)): BUSCO database. This input is optional. If provided BUSCO will run in offline mode. If not provided the required BUSCO database will be download.
+- `busco-db` ([`ReferenceDB[BUSCO]`](https://github.com/bokulich-lab/q2-moshpit/wiki/ReferenceDB%5BBuscoDB%5D)): BUSCO database. This input is optional. If provided BUSCO will run in offline mode. If not provided the required BUSCO database will be download.
 
 ## Outputs
 - `visualization` (VISUALIZATION):  Visualizations summarizing the results of the analysis. 
