@@ -1,4 +1,4 @@
-This action uses Prodigal (todo: link) (PROkaryotic DYnamic programming Gene-finding ALgorithm), a gene prediction method designed for improved gene structure prediction, translation initiation site recognition, and reduced false positives in prokaryotic genomes.
+This action uses [Prodigal](https://github.com/hyattpd/prodigal/wiki) (PROkaryotic DYnamic programming Gene-finding ALgorithm), a gene prediction method designed for improved gene structure prediction, translation initiation site recognition, and reduced false positives in prokaryotic genomes.
 
 > For the full description of the action's inputs, outputs and parameters run `qiime moshpit evaluate-busco --help` in the terminal.
 
