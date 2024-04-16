@@ -1,4 +1,4 @@
-In this tutorial we will be transforming raw sequencing reads into Metagenome-Assembled Genomes (MAGs) using Qiime. Before you start make sure you have a working virtual environment (instructions available [here](../Home#installation)).
+In this tutorial we will be transforming raw sequencing reads into Metagenome-Assembled Genomes (MAGs) using Qiime2. Before you start make sure you have a working virtual environment (instructions available [here](../Home#installation)).
 
 > Approximate runtime:  6 hours and 43 minutes
 
