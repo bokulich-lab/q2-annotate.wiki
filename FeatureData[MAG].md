@@ -27,5 +27,5 @@ data
 - Actions in `q2-moshpit` that have this semantic type:
 
 ### As Input
-- [`predict-genes-prodigal`](https://github.com/bokulich-lab/q2-moshpit/wiki/predict%E2%80%90genes%E2%80%90prodigal)
+- [`qiime moshpit predict-genes-prodigal`](https://github.com/bokulich-lab/q2-moshpit/wiki/predict%E2%80%90genes%E2%80%90prodigal)
 
