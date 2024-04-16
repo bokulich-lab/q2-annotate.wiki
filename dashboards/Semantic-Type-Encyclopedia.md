@@ -1,4 +1,4 @@
-"QIIME 2 uses a combination of types and formats to represent: what data means and how to use it." See [Qiime2 Documentation on Semantic Types](https://dev.qiime2.org/latest/storing-data/types/) for more information.
+"QIIME 2 uses a combination of types and formats to represent what data means and how to use it." See [Qiime2 Documentation on Semantic Types](https://dev.qiime2.org/latest/storing-data/types/) for more information.
 
 Below we list some semantic types that are especially relevant to `q2-moshpit`.
 
