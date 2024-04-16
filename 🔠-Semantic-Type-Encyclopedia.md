@@ -6,7 +6,7 @@ Inputs and outputs in Qiime2 are zip files with specific structures and contents
 Below we list some semantic types that are especially relevant to `q2-moshpit` actions. By providing this information we hope to help users navigate their way through the functionality that `q2-moshpit` offers. Each semantic-type information page contains the following sections:
 
 - **Short description** of the contents of artifacts with the given semantic type.
-- **Artifact Format**: The Python class that defines the given semantic type. Inside this class, the expected structure and names of the files in the artifact are defined.
+- **Artifact Format**: The Python class that defines the given semantic type. Inside this class, the expected folder structure as well as the names of the files that the artifact should have are defined.
 - **Expected Folder Structure**: Tree diagram of a folder that would comply with the given semantic type.
 - **Where to find <`semantic-type-name`>**: list of tutorials where this semantic type is used.
    - subsections in this section specify the action where the given semantic type is used, either as input, output, or both. 
