@@ -23,11 +23,9 @@ data
 ```
 
 ## Where to find `FeatureData[MAG]`
-- TODO: Tutorial name 
+- [Predict genes from MAGs](https://github.com/bokulich-lab/q2-moshpit/wiki/Predict-Genes-from-MAGs)
 - Actions in `q2-moshpit` that have this semantic type:
 
 ### As Input
-- action
+- [`predict-genes-prodigal`](https://github.com/bokulich-lab/q2-moshpit/wiki/predict%E2%80%90genes%E2%80%90prodigal)
 
-### As Output
-- action
