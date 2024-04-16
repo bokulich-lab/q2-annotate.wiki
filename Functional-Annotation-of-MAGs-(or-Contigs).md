@@ -2,22 +2,74 @@ Here we will assume that you already have a `mags.qza` artifact to work with. Th
 
 The process of functionally annotating your MAGs or contigs will involve several actions, more or less depending on what reference databases you want to use. The process can be broadly categorized into 3 stages: 
 
-1. downloading or building the reference database
-2. searching your contigs or MAGs for homologs against the reference database
-3. functionally annotating the search hit against the Eggnog database
+1. Downloading or building the reference database
+2. Searching your contigs or MAGs for homologs against the reference database
+3. Functionally annotating the search hits against the Eggnog database
 
-# Downloading or Building the Reference Database
-## Diamond Database
-### Download the Full Database (all taxa)
-### Download Database for a Specific Taxon
-### Create a Diamond Database from a Custom Protein Database
+<details><summary><h2>1. Downloading or Building the Reference Database</h2></summary>
 
-## HMM Database
-### Download Database for a Specific Taxon
+Homologs can be found by comparing sequences to reference databases like [Diamond](https://github.com/bbuchfink/diamond), [HMMER](https://github.com/EddyRivasLab/hmmer), and [MMseqs2](https://github.com/soedinglab/MMseqs2). So the first order of business is fetching one of these (you can choose which one to use). 
+
+<details><summary><h3>Diamond Database</h3></summary>
+You must choose whether to download the complete Diamond reference database, only a portion of it (e.g. for a given taxon), or whether to create a custom database from user-provided protein sequences.  
+
+<details><summary><h4>Download the Full Database (All Taxa)</h4></summary>
+
+> At least 18 GB of storage space is required to run this
+  action.
+```bash
+qiime moshpit fetch-diamond-db \
+   --o-diamond-db diamond_db.qza
+```
+</details>
+
+<details><summary><h4>Download Database for a Specific Taxon</h4></summary>
+
+> At least 18 GB of storage space is required to run this
+First, we must download the Eggnog protein sequence database.
+```bash
+qiime moshpit fetch-eggnog-proteins \
+   --o-eggnog-proteins eggnog_proteins.qza
+```
+
+Now we can use this database to construct a Diamond database for a specific taxon. The `--p-taxon` parameter is the taxon ID number for which to build the database (here 2 = Bacteria). 
+```bash
+qiime moshpit build-eggnog-diamond-db \
+   --i-eggnog-proteins eggnog_proteins.qza \
+   --p-taxon 2 \
+   --o-diamond-db diamond_db.qza \
+   --verbose
+```
+</details>
+
+<details><summary><h4>Create a Diamond Database from a Custom Protein Database</h4></summary>
+</details>
+
+</details>
+
+<details><summary><h3>HMMER Database</h3></summary>
 TODO
+</details>
 
-# Searching for Homologues
-## Diamond
-## HMM
+<details><summary><h3>MMseqs2 Database</h3></summary>
+TODO
+</details>
+</details>
 
-# Functional Annotation
+<details><summary><h2>2. Searching for Homologues</h2></summary>
+
+<details><summary><h3>Diamond</h3></summary>
+TODO
+</details>
+
+<details><summary><h3>HMMER</h3></summary>
+TODO
+</details>
+
+<details><summary><h3>MMseqs2</h3></summary>
+TODO
+</details>
+</details>
+
+<details><summary><h2>3. Functional Annotation</h2></summary>
+</details>
