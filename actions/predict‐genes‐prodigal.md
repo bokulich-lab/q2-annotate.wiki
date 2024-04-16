@@ -1,14 +1,14 @@
 This action uses [Prodigal](https://github.com/hyattpd/prodigal/wiki) (PROkaryotic DYnamic programming Gene-finding ALgorithm), a gene prediction method designed for improved gene structure prediction, translation initiation site recognition, and reduced false positives in prokaryotic genomes.
 
-> For the full description of the action's inputs, outputs and parameters run `qiime moshpit evaluate-busco --help` in the terminal.
+> For the full description of the action's inputs, outputs, and parameters run `qiime moshpit evaluate-busco --help` in the terminal.
 
 ## Inputs
-- `mags` ([`FeatureData[MAG]`](todo: link)): MAGs to be analyzed.
+- `mags` ([`FeatureData[MAG]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BMAG%5D)): MAGs to be analyzed.
 
 ## Outputs
-- `loci` (`GenomeData[Loci]` (todo: link)): Gene coordinates files (one per MAG) listing the location of each predicted gene as well as some additional scoring information.
-- `genes` (`GenomeData[Genes]` (todo: link)): Fasta files (one per MAG) with the nucleotide sequences of the predicted genes.
-- `proteins` (`GenomeData[Proteins]` (todo: link)): Fasta files (one per MAG) with the protein translation of the predicted genes. 
+- `loci` ([`GenomeData[Loci]`](https://github.com/bokulich-lab/q2-moshpit/wiki/GenomeData%5BLoci%5D)): Gene coordinates files (one per MAG) listing the location of each predicted gene as well as some additional scoring information.
+- `genes` ([`GenomeData[Genes]`](https://github.com/bokulich-lab/q2-moshpit/wiki/GenomeData%5BGenes%5D)): Fasta files (one per MAG) with the nucleotide sequences of the predicted genes.
+- `proteins` ([`GenomeData[Proteins]`](https://github.com/bokulich-lab/q2-moshpit/wiki/GenomeData%5BProteins%5D)): Fasta files (one per MAG) with the protein translation of the predicted genes. 
 
 ## Citation
 ```
