@@ -1,4 +1,4 @@
-This action uses BUSCO (Benchmarking Universal Single-Copy Ortholog assessment tool) to assess the quality of assembled MAGs and generates visualizations summarizing the results.
+This action uses [BUSCO](https://busco.ezlab.org/) (Benchmarking Universal Single-Copy Ortholog assessment tool) to assess the quality of assembled MAGs and generates visualizations summarizing the results.
 
 > For the full description of the action's inputs, outputs and parameters run `qiime moshpit evaluate-busco --help` in the terminal.
 
