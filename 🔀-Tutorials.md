@@ -5,4 +5,4 @@ Welcome to `q2-moshpit` tutorials! Below you will find links to tutorials for di
 - [Generate MAGs from reads](https://github.com/bokulich-lab/q2-moshpit/wiki/Generate-MAGs-from-Reads)
 - [MAG quality control](https://github.com/bokulich-lab/q2-moshpit/wiki/MAG-Quality-Control)
 - [Predict genes from MAGs](https://github.com/bokulich-lab/q2-moshpit/wiki/Predict-Genes-from-MAGs)
-- [Functional annotation of MAGs](https://github.com/bokulich-lab/q2-moshpit/wiki/Functional-annotation-of-MAGs)
+- [Functional annotation of MAGs](https://github.com/bokulich-lab/q2-moshpit/wiki/Functional-Annotation-of-MAGs-(or-Contigs))
