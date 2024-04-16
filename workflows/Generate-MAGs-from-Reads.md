@@ -115,5 +115,6 @@ Once you have obtained your MAGs you can use `q2-moshpit` to do quality control,
 - [MAG Quality Control](./mag_quality_control.md)
 - [Annotate MAGs contigs](./annotate_mags_or_contigs.md)
 - [Predict Genes from MAGs](./predict_genes_from_mags.md)
+- [Functional Annotation of MAGs (or Contigs)](https://github.com/bokulich-lab/q2-moshpit/wiki/Functional-Annotation-of-MAGs-%28or-Contigs%29)
 
 
