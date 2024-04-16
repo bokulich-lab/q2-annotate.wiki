@@ -1,4 +1,4 @@
-Collection of gene feature tables (Generic Feature Format Version 3 a.k.a GFF3) describing, among other things, gene-loci.
+Collection of genomic fasta files in multiple FASTA format. Essentially these are identical to the input but the headers of the sequences are annotated. 
 
 ## Artifact Format
 ```python
