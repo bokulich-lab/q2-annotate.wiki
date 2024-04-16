@@ -1,6 +1,6 @@
-"QIIME 2 uses a combination of types and formats to represent what data means and how to use it." See [Qiime2 Documentation on Semantic Types](https://dev.qiime2.org/latest/storing-data/types/) for more information.
+Inputs and outputs in Qiime2 are zip files with specific structures and contents. Only these special zip files (called **artifacts** in Qiime 2 terminology) can be used or produced by Qiime2 **actions**, which are programs that fetch data, transform it, or analyze it. The structure of a given artifact is dictated by its associated semantic type. Qiime2 uses semantic types to check that only valid and complete inputs are used and/or that complete and valid outputs are produced for a given action. Below we list some semantic types that are especially relevant to `q2-moshpit`.
 
-Below we list some semantic types that are especially relevant to `q2-moshpit`.
+> See Qiime2 Documentation on [semantic types](https://docs.qiime2.org/2024.2/semantic-types/) and [actions](https://docs.qiime2.org/2024.2/concepts/#methods-and-visualizers:~:text=Methods%20and%20visualizers%C2%B6) for more information.
 
 ## `SampleData`
 Data organized by sample.
@@ -9,7 +9,7 @@ Data organized by sample.
 - [`SampleData[Contigs]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BContigs%5D)
 
 ## `ReferenceDB`
-Reference databases needed to run several actions.
+Reference databases (needed to run several actions).
 
 - [`ReferenceDB[BuscoDB]`](https://github.com/bokulich-lab/q2-moshpit/wiki/ReferenceDB%5BBuscoDB%5D)
 
