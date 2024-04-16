@@ -14,9 +14,9 @@ class LociDirectoryFormat(model.DirectoryFormat):
 ## Expected Folder Structure
 ```shell
 data
-├── <some_ID_ir_folder>loci<some_number>.gff
+├── <some_ID_or_folder>loci<some_number>.gff
 ⋮
-└── <some_ID_ir_folder>_loci<some_number>.gff
+└── <some_ID_or_folder>loci<some_number>.gff
 ```
 
 ## Where to find `GenomeData[Loci]`
