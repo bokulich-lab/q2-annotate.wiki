@@ -16,7 +16,10 @@ class MAGSequencesDirFmt(model.DirectoryFormat):
 
 ## Expected Folder Structure
 ```shell
-
+data
+├── <mad_id>.fa
+⋮
+└── <mad_id>.fa
 ```
 
 ## Where to find `FeatureData[MAG]`
