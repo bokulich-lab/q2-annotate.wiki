@@ -43,6 +43,32 @@ qiime moshpit build-eggnog-diamond-db \
 </details>
 
 <details><summary><h4>Create a Diamond Database from a Custom Protein Database</h4></summary>
+
+First, we must download the NCBI taxonomy database.
+> At least 30 GB of storage space is required to run this action.
+```bash
+qiime moshpit fetch-ncbi-taxonomy \
+   --o-taxonomy taxonomy.qza
+```
+
+Now if you choose this option it's because you wave a protein reference database that you would like to use to construct the Diamond database. Collect (if you have not already) all of your sequences in the same fasta file and import it into a Qiime2 artifact with the `FeatureData[ProteinSequence]` semantic type (TODO: link to page).
+```bash
+qiime tools import \
+--input-path my_proteins.fasta \
+--output-path my_proteins.qza \
+--type "FeatureData[ProteinSequence]"
+```
+
+Now you can construct a Diamond reference database.
+```bash
+qiime moshpit build-custom-diamond-db \
+   --i-seqs my_proteins.qza \
+   --i-taxonomy taxonomy.qza \
+   --p-threads 6 \
+   --o-diamond-db diamond.qza \
+   --verbose
+```
+
 </details>
 
 </details>
