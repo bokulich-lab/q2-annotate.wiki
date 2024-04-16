@@ -49,14 +49,16 @@ First, we must download the NCBI taxonomy database.
 ```bash
 qiime moshpit fetch-ncbi-taxonomy \
    --o-taxonomy taxonomy.qza
+   --verbose
 ```
 
 Now if you choose this option it's because you wave a protein reference database that you would like to use to construct the Diamond database. Collect (if you have not already) all of your sequences in the same fasta file and import it into a Qiime2 artifact with the `FeatureData[ProteinSequence]` semantic type (TODO: link to page).
 ```bash
 qiime tools import \
---input-path my_proteins.fasta \
---output-path my_proteins.qza \
---type "FeatureData[ProteinSequence]"
+   --input-path my_proteins.fasta \
+   --output-path my_proteins.qza \
+   --type "FeatureData[ProteinSequence]"
+   --verbose
 ```
 
 Now you can construct a Diamond reference database.
@@ -64,7 +66,6 @@ Now you can construct a Diamond reference database.
 qiime moshpit build-custom-diamond-db \
    --i-seqs my_proteins.qza \
    --i-taxonomy taxonomy.qza \
-   --p-threads 6 \
    --o-diamond-db diamond.qza \
    --verbose
 ```
@@ -85,7 +86,16 @@ TODO
 <details><summary><h2>2. Searching for Homologues</h2></summary>
 
 <details><summary><h3>Diamond</h3></summary>
-TODO
+
+Now combining the database obtained from the steps above and our MAGs (or contigs), we can search for homologue genes useing Diamond. 
+```bash
+qiime moshpit eggnog-diamond-search \
+   --i-sequences mags.qza \
+   --i-diamond-db diamond_db.qza \
+   --o-eggnog-hits hits.qza \
+   --o-table table.qza \
+   --verbose
+```
 </details>
 
 <details><summary><h3>HMMER</h3></summary>
@@ -98,4 +108,19 @@ TODO
 </details>
 
 <details><summary><h2>3. Functional Annotation</h2></summary>
+First, we need to fetch the eggnog data.
+```bash
+qiime moshpit fetch-eggnog-db \
+   --o-eggnog-db eggnog.db \
+   --verbose
+```
+
+Then we can finally annotate the hits from the previous stage against the database we just fetched. 
+```bash
+qiime moshpit eggnog-annotate \
+   --i-eggnog-hits hits.qza \
+   --i-eggnog-db eggnog_db.qza \
+   --o-ortholog-annotations annotations.qza \
+   --verbose
+```
 </details>
