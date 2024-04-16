@@ -23,8 +23,8 @@ data
 ```
 
 ## Where to find `SampleData[MAGs]`
-- See [Generate MAGs from Reads](./generate_mags_from_reads.md) tutorial for a full example. 
-- Bellow we list actions in `q2-moshpit` that have this semantic type as output or input. 
+- See [Generate MAGs from reads](./generate_mags_from_reads.md) tutorial for a full example. 
+- Below we list actions in `q2-moshpit` that have this semantic type as output or input. 
 
 ### As Input
 - `qiime moshpit dereplicate-mags` # TODO: Link to md page
