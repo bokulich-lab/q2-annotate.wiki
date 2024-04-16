@@ -18,8 +18,8 @@ data
 ```
 
 ## Where to find `SampleData[Contigs]`
-- See [Generate MAGs from Reads](./generate_mags_from_reads.md) tutorial for a full example. 
-- Bellow we list actions in `q2-moshpit` and `q2-assembly` that have this semantic type as output, input or both. 
+- See [Generate MAGs from reads](./generate_mags_from_reads.md) tutorial for a full example. 
+- Below we list actions in `q2-moshpit` and `q2-assembly` that have this semantic type as output, input, or both. 
 
 ### As Input
 - `qiime assambly index-contigs`
