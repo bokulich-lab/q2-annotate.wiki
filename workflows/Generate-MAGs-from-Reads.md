@@ -112,9 +112,8 @@ qiime moshpit bin-contigs-metabat \
 ## Related tutorials
 Once you have obtained your MAGs you can use `q2-moshpit` to do quality control, gene prediction, or functional annotation.
 
-- [MAG Quality Control](./mag_quality_control.md)
-- [Annotate MAGs contigs](./annotate_mags_or_contigs.md)
-- [Predict Genes from MAGs](./predict_genes_from_mags.md)
+- [MAG Quality Control](https://github.com/bokulich-lab/q2-moshpit/wiki/MAG-Quality-Control)
+- [Predict Genes from MAGs](https://github.com/bokulich-lab/q2-moshpit/wiki/Predict-Genes-from-MAGs)
 - [Functional Annotation of MAGs (or Contigs)](https://github.com/bokulich-lab/q2-moshpit/wiki/Functional-Annotation-of-MAGs-%28or-Contigs%29)
 
 
