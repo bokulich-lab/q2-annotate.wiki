@@ -23,7 +23,7 @@ data
 ```
 
 ## Where to find `FeatureData[MAG]`
-- [Predict genes from MAGs](https://github.com/bokulich-lab/q2-moshpit/wiki/Predict-Genes-from-MAGs)
+- [Predict genes from MAGs](https://github.com/bokulich-lab/q2-moshpit/wiki/Predict-Genes-from-MAGs) tutorial.
 - Actions in `q2-moshpit` that have this semantic type:
 
 ### As Input
