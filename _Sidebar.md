@@ -1,4 +1,4 @@
-🏠 [Home](https://github.com/bokulich-lab/q2-moshpit/wiki/🏠-Home)
+🏠 [Home](https://github.com/bokulich-lab/q2-moshpit/wiki)
 ---
 🔀 [Tutorials](https://github.com/bokulich-lab/q2-moshpit/wiki/🔀-Tutorials)
 ---
