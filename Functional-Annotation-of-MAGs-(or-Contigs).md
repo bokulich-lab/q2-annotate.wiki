@@ -108,14 +108,16 @@ TODO
 </details>
 
 <details><summary><h2>3. Functional Annotation</h2></summary>
-First, we need to fetch the eggnog data.
+
+First, we need to fetch the eggnog database.
+
 ```bash
 qiime moshpit fetch-eggnog-db \
    --o-eggnog-db eggnog.db \
    --verbose
 ```
 
-Then we can finally annotate the hits from the previous stage against the database we just fetched. 
+Then we can finally annotate the homologues we found in the previous stage against the database we just fetched. 
 ```bash
 qiime moshpit eggnog-annotate \
    --i-eggnog-hits hits.qza \
