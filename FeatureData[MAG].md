@@ -9,6 +9,14 @@ class MAGSequencesDirFmt(model.DirectoryFormat):
     )
 
     sequences = model.FileCollection(pathspec, format=DNAFASTAFormat)
+    @sequences.set_path_maker
+    def sequences_path_maker(self, mag_id):
+        return r'%s.fasta' % mag_id
+```
+
+## Expected Folder Structure
+```shell
+
 ```
 
 ## Where to find `FeatureData[MAG]`
