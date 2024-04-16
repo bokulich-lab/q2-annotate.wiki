@@ -1,4 +1,4 @@
-Welcome to `q2-moshpit` tutorials! Below you will find links to tutorials showcaseing `q2-moshpit` for different use cases.
+Welcome to `q2-moshpit` tutorials! Below you will find links to different tutorials, showcasing `q2-moshpit` for different use cases.
 
 > All runtime estimates are based on a MacBook Pro with 8 intel cores and 16 GB RAM, and the input from the tutorials below. 
 
