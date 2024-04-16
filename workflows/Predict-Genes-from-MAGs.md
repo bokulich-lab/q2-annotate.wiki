@@ -2,7 +2,7 @@ Once you have a Qiime artifact containing your MAGs (e.g. `mags.qza`) you can us
 
 > You can find out more about how to generate a `mags.qza` artifact in the [Generate MAGs from reads tutorial](https://github.com/bokulich-lab/q2-moshpit/wiki/Generate-MAGs-from-Reads)
 
-> Estimated runtime: less than a minute
+> Estimated runtime: < 1 minute
 
 ```shell
 qiime moshpit predict-genes-prodigal \
