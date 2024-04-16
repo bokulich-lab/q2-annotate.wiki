@@ -1,5 +1,4 @@
-Collection of genomic fasta files in multiple FASTA format. Essentially these are identical to the input but the headers of the sequences are annotated. 
-
+Collection of genomic fasta files in multiple FASTA format.
 ## Artifact Format
 ```python
 class GenesDirectoryFormat(model.DirectoryFormat):
