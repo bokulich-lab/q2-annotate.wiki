@@ -28,7 +28,7 @@ data
 
 ### As Input
 - `qiime moshpit dereplicate-mags` # TODO: Link to md page
-- `qiime moshpit evaluate-busco` # TODO: Link to md page
+- [`qiime moshpit evaluate-busco`](https://github.com/bokulich-lab/q2-moshpit/wiki/evaluate%E2%80%90busco)
 
 ### As Output
 - [`qiime moshpit bin-contigs-metabat`](./bin-contigs-metabat.md)
