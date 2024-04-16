@@ -14,7 +14,7 @@ Reference databases needed to run several actions.
 - [`ReferenceDB[BuscoDB]`](https://github.com/bokulich-lab/q2-moshpit/wiki/ReferenceDB%5BBuscoDB%5D)
 
 ## `FeatureData`
-Data organized by features (e.g. MAGs, sequences, taxonomy).
+Data organized by feature (e.g. MAGs, sequences, taxonomy).
 
 - [`FeatureData[MAG]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BMAG%5D)
 
