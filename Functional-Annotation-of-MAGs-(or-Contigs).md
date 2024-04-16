@@ -1,6 +1,6 @@
-Here we will assume that you already have a `mags.qza` artifact to work with. The run-time estimates are based on the dereplicated version of the `mags.qza` artifact from the [Generate MAGs from Reads tutorial](https://github.com/bokulich-lab/q2-moshpit/wiki/Generate-MAGs-from-Reads).
+Here we will assume that you already have a `mags.qza` artifact to work with. The run-time estimates are based on the dereplicated (TODO: link to dereplication tutorial) version of the `mags.qza` artifact from the [Generate MAGs from Reads tutorial](https://github.com/bokulich-lab/q2-moshpit/wiki/Generate-MAGs-from-Reads).
 
-The process of functionally annotating your MAGs or contigs will involve several actions, more or less depending on what reference databases you want to use. The process can be broadly categorized into 3 stages: 
+The process of functionally annotating your MAGs or contigs will involve several actions, more or less depending on what reference databases you want to use. The process can be broadly conceptualized into 3 stages: 
 
 1. Downloading or building the reference database
 2. Searching your contigs or MAGs for homologs against the reference database
