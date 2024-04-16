@@ -1,9 +1,9 @@
-Once you have an qiime artifact containing you MAGs (e.g. `mags.qza`) you can use [BUSCO](https://busco.ezlab.org/) within `q2-moshpit` to evaluate their quality. Alternatively you can use the `q2-checkm` plugin to evaluate them with [CheckM](https://github.com/Ecogenomics/CheckM/wiki).
+Once you have a Qiime artifact containing your MAGs (e.g. `mags.qza`) you can use [BUSCO](https://busco.ezlab.org/) within `q2-moshpit` to evaluate their quality. Alternatively, you can use the `q2-checkm` plugin to evaluate them with [CheckM](https://github.com/Ecogenomics/CheckM/wiki).
 
 > You can find out more about how to generate a `mags.qza` artifact in the [Generate MAGs from Reads tutorial](https://github.com/bokulich-lab/q2-moshpit/wiki/Generate-MAGs-from-Reads)
 
 ## Evaluate MAGs with BUSCO
-First we need to download the busco database. We can do so using the [`fetch-busco-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90busco%E2%80%90db) action from `q2-moshpit`. The following command will download the busco lineage datasets for all prokaryotes.
+First, we need to download the busco database. We can do so using the [`fetch-busco-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90busco%E2%80%90db) action from `q2-moshpit`. The following command will download the busco lineage datasets for all prokaryotes.
 
 > Estimated runtime: 45 minutes
 ```shell
