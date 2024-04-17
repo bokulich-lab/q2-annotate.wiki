@@ -46,13 +46,18 @@ qiime moshpit build-eggnog-diamond-db \
 
 <details><summary><h4>Create a Diamond Database from a Custom Protein Database</h4></summary>
 
-First, we download the NCBI taxonomy database using the [`fetch-ncbi-taxonomy`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90ncbi%E2%80%90taxonomy) action. 
+<details><summary><h5>Optional</h4></summary>
+
+If you want the resulting Diamond database to have taxonomy features, first download the NCBI taxonomy database using the [`fetch-ncbi-taxonomy`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90ncbi%E2%80%90taxonomy) action. 
 > ⚠️ At least 30 GB of free storage space is required to run this action.
 ```bash
 qiime moshpit fetch-ncbi-taxonomy \
    --o-taxonomy taxonomy.qza
    --verbose
 ```
+
+If you don't want taxonomy features just skip this step.
+</details>
 
 Now if you chose this option it's because you have a protein reference database that you would like to use to construct the Diamond database. Collect (if you have not already) all of your sequences in the same fasta file and import it into a Qiime2 artifact with the [`FeatureData[ProteinSequence]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BProteinSequence%5D) semantic type.
 ```bash
@@ -63,11 +68,11 @@ qiime tools import \
    --verbose
 ```
 
-Now, construct a Diamond reference database using the [`build-custom-diamond-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/build%E2%80%90custom%E2%80%90diamond%E2%80%90db) action. 
+Now, construct a Diamond reference database using the [`build-custom-diamond-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/build%E2%80%90custom%E2%80%90diamond%E2%80%90db) action.
+> If you decided to include taxonomy information in your database (e.g. the optional step above) don't forget to include a `--i-taxonomy taxonomy.qza` line in the command below. 
 ```bash
 qiime moshpit build-custom-diamond-db \
    --i-seqs my_proteins.qza \
-   --i-taxonomy taxonomy.qza \
    --o-diamond-db diamond.qza \
    --verbose
 ```
