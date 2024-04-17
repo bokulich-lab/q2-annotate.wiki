@@ -91,10 +91,12 @@ TODO
 </details>
 
 <details><summary><h2>2. Searching for Homologues</h2></summary>
+Search for hologosues by checking your sequences against a reference database. 
 
 <details><summary><h3>Diamond Search</h3></summary>
 
-Now combining the database obtained from the steps above and our MAGs (or contigs), we can search for homologue genes useing Diamond. 
+Search for homologues in your MAGs or contigs by comparing them againas a Diamond database. Do this by using the [`eggnog-diamond-search`](https://github.com/bokulich-lab/q2-moshpit/wiki/eggnog%E2%80%90diamond%E2%80%90search) action.
+
 ```bash
 qiime moshpit eggnog-diamond-search \
    --i-sequences mags.qza \
