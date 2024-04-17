@@ -7,9 +7,8 @@ Below we list some semantic types that are especially relevant to `q2-moshpit` a
 
 - **Short description** of the contents of artifacts with the given semantic type.
 - **Artifact Format**: The Python class that defines the given semantic type. Inside this class, the expected folder structure as well as the names of the files that the artifact should have are defined.
-- **Expected Folder Structure**: Tree diagram of a folder that would comply with the given semantic type.
-- **Where to find <`semantic-type-name`>**: list of tutorials where this semantic type is used.
-   - subsections in this section list actions where the given semantic type is used, either as input, output, or both. 
+- **Expected Folder Structure**: Tree diagram of a folder and files that could comply with the given semantic type.
+- **Where to find <`semantic-type-name`>**: list actions where the given semantic type is used, either as input, output, or both. 
 
 Lastly below you will find semantic types grouped by their corresponding [composite type](https://dev.qiime2.org/latest/storing-data/types/#:~:text=computers%20can%20use.-,Defining%20a%20Type,and%20dining%20utensils.%20Let%E2%80%99s%20define%20some%20composite%20types%20to%20group%20them%3A,-Dining%20%3D%20SemanticType), which is just another semantic type that is used to define groups of related semantic types.
 
