@@ -3,7 +3,7 @@ Here we will assume that you already have a `mags.qza` artifact to work with. Th
 The process of functionally annotating your MAGs or contigs will involve several actions, more or less depending on what reference databases you want to use. The process can be broadly conceptualized into 3 stages: 
 
 1. Downloading or building the reference database
-2. Searching your contigs or MAGs for homologs against the reference database
+2. Searching your contigs or MAGs for homologs against a reference database
 3. Functionally annotating the search hits against the Eggnog database
 
 <details><summary><h2>1. Downloading or Building the Reference Database</h2></summary>
