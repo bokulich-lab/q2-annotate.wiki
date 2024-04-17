@@ -54,7 +54,7 @@ qiime moshpit fetch-ncbi-taxonomy \
    --verbose
 ```
 
-Now if you choose this option it's because you wave a protein reference database that you would like to use to construct the Diamond database. Collect (if you have not already) all of your sequences in the same fasta file and import it into a Qiime2 artifact with the `FeatureData[ProteinSequence]` semantic type (TODO: link to page).
+Now if you chose this option it's because you have a protein reference database that you would like to use to construct the Diamond database. Collect (if you have not already) all of your sequences in the same fasta file and import it into a Qiime2 artifact with the `FeatureData[ProteinSequence]` semantic type (TODO: link to page).
 ```bash
 qiime tools import \
    --input-path my_proteins.fasta \
