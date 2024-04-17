@@ -32,6 +32,7 @@ Reference databases (needed to run several actions).
 Data organized by feature (e.g. MAGs, sequences, taxonomy).
 
 - [`FeatureData[MAG]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BMAG%5D)
+[`FeatureData[ProteinSequence]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BProteinSequence%5D) TODO
 
 ### `GenomeData`
 TODO: Small description of `GenomeData` composite type. 
