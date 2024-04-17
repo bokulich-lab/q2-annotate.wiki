@@ -10,5 +10,5 @@ List of actions available in `q2-mosphit`.
 - [`fetch-diamond-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90diamond%E2%80%90db)
 - [`fetch-eggnog-proteins`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90eggnog%E2%80%90proteins)
 - [`fetch-eggnog-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90eggnog%E2%80%90db) TODO
-- [`fetch-ncbi-taxonomy`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90ncbi%E2%80%90taxonomy) TODO
+- [`fetch-ncbi-taxonomy`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90ncbi%E2%80%90taxonomy)
 - [`fetch‐busco‐db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90busco%E2%80%90db)
