@@ -1,4 +1,4 @@
-Creates an artifact containing a Diamond database from a protein database.
+Creates a Diamond database from a custom protein database.
 > - For the full description of the action's inputs, outputs and parameters run `qiime moshpit build‐custom‐diamond‐db --help` in the terminal.
 
 ### Inputs
