@@ -1,1 +1,33 @@
-TODO
+Downloads Eggnog protein database and stores it in an output artifact. 
+> - At least 18 GB of storage space is required to run this action.
+> - For the full description of the action's inputs, outputs and parameters run `qiime moshpit fetch-eggnog-proteins --help` in the terminal.
+
+## Inputs
+No inputs are needed for this action.
+
+## Outputs
+- `eggnog-proteins` ([`ReferenceDB[EggnogProteinSequences]`](https://github.com/bokulich-lab/q2-moshpit/wiki/ReferenceDB%5BEggnogProteinSequences%5D)): Eggnog protein database.
+
+## Tutorials
+List of tutorials that involve this action. 
+
+- [Functional Annotation of MAGs (or Contigs)](https://github.com/bokulich-lab/q2-moshpit/wiki/Functional-Annotation-of-MAGs-(or-Contigs))
+
+## Citation
+```
+@article{key0,
+ author = {Huerta-Cepas, Jaime and Szklarczyk, Damian and Heller, Davide and Hernández-Plaza, Ana and Forslund, Sofia K and Cook, Helen and Mende, Daniel R and Letunic, Ivica and Rattei, Thomas and Jensen, Lars J and von Mering, Christian and Bork, Peer},
+ doi = {10.1093/nar/gky1085},
+ issn = {0305-1048},
+ journal = {Nucleic Acids Research},
+ month = {January},
+ number = {D1},
+ pages = {D309--D314},
+ shorttitle = {eggNOG 5.0},
+ title = {eggNOG 5.0: a hierarchical, functionally and phylogenetically annotated orthology resource based on 5090 organisms and 2502 viruses},
+ url = {https://doi.org/10.1093/nar/gky1085},
+ urldate = {2024-01-18},
+ volume = {47},
+ year = {2019}
+}
+```
