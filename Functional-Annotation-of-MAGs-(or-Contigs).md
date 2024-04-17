@@ -46,7 +46,7 @@ qiime moshpit build-eggnog-diamond-db \
 
 <details><summary><h4>Create a Diamond Database from a Custom Protein Database</h4></summary>
 
-First, we must download the NCBI taxonomy database.
+First, we download the NCBI taxonomy database using the [`fetch-ncbi-taxonomy`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90ncbi%E2%80%90taxonomy) action. 
 > At least 30 GB of storage space is required to run this action.
 ```bash
 qiime moshpit fetch-ncbi-taxonomy \
