@@ -15,6 +15,7 @@ You must choose whether to download the complete Diamond reference database, onl
 
 <details><summary><h4>Download the Full Database (All Taxa)</h4></summary>
 
+Use the [`fetch-diamond-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90diamond%E2%80%90db) action to download and save the full Diamond reference database. 
 > At least 18 GB of storage space is required to run this
   action.
 ```bash
@@ -25,14 +26,15 @@ qiime moshpit fetch-diamond-db \
 
 <details><summary><h4>Download Database for a Specific Taxon</h4></summary>
 
-> At least 18 GB of storage space is required to run this
+Use the [`fetch-eggnog-proteins`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90eggnog%E2%80%90proteins) action to download and save the Eggnog protein database. 
+> At least 18 GB of free storage space in your machine is required to run this.
 First, we must download the Eggnog protein sequence database.
 ```bash
 qiime moshpit fetch-eggnog-proteins \
    --o-eggnog-proteins eggnog_proteins.qza
 ```
 
-Now we can use this database to construct a Diamond database for a specific taxon. The `--p-taxon` parameter is the taxon ID number for which to build the database (here 2 = Bacteria). 
+Now we can use this database to construct a Diamond database for a specific taxon, using the [`build-eggnog-diamond-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/build%E2%80%90eggnog%E2%80%90diamond%E2%80%90db) action. The `--p-taxon` parameter specifies the taxon ID number for which to build the database (here 2 = Bacteria). 
 ```bash
 qiime moshpit build-eggnog-diamond-db \
    --i-eggnog-proteins eggnog_proteins.qza \
