@@ -8,10 +8,10 @@ The process of functionally annotating your MAGs or contigs will involve several
 
 <details><summary><h2>1. Downloading or Building the Reference Database</h2></summary>
 
-Homologs can be found by comparing sequences to reference databases like [Diamond](https://github.com/bbuchfink/diamond), [HMMER](https://github.com/EddyRivasLab/hmmer), and [MMseqs2](https://github.com/soedinglab/MMseqs2). So the first order of business is fetching one of these (you can choose which one to use). 
+Homologs can be found by comparing sequences to reference databases (e.g. [Diamond](https://github.com/bbuchfink/diamond), [HMMER](https://github.com/EddyRivasLab/hmmer), and [MMseqs2](https://github.com/soedinglab/MMseqs2)). Below you will find several options for fetching or constructing one of these reference databases. Feel free to choose the one that best fits your needs. 
 
-<details><summary><h3>Diamond Database</h3></summary>
-You must choose whether to download the complete Diamond reference database, only a portion of it (e.g. for a given taxon), or whether to create a custom database from user-provided protein sequences.  
+<details><summary><h3>Create a Diamond Database</h3></summary>
+You must choose whether to download the complete Diamond reference database, only a portion of it (i.e. for a given taxon), or whether to create a custom database from user-provided protein sequences.  
 
 <details><summary><h4>Download the Full Database (All Taxa)</h4></summary>
 
@@ -69,7 +69,7 @@ qiime tools import \
 ```
 
 Now, construct a Diamond reference database using the [`build-custom-diamond-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/build%E2%80%90custom%E2%80%90diamond%E2%80%90db) action.
-> If you decided to include taxonomy information in your database (e.g. the optional step above) don't forget to include a `--i-taxonomy taxonomy.qza` line in the command below. 
+> If you decided to include taxonomy information in your database (i.e. the optional step above) don't forget to include a `--i-taxonomy taxonomy.qza` line in the command below. 
 ```bash
 qiime moshpit build-custom-diamond-db \
    --i-seqs my_proteins.qza \
@@ -81,18 +81,18 @@ qiime moshpit build-custom-diamond-db \
 
 </details>
 
-<details><summary><h3>HMMER Database</h3></summary>
+<details><summary><h3>Create a HMMER Database</h3></summary>
 TODO
 </details>
 
-<details><summary><h3>MMseqs2 Database</h3></summary>
+<details><summary><h3>Create a MMseqs2 Database</h3></summary>
 TODO
 </details>
 </details>
 
 <details><summary><h2>2. Searching for Homologues</h2></summary>
 
-<details><summary><h3>Diamond</h3></summary>
+<details><summary><h3>Diamond Search</h3></summary>
 
 Now combining the database obtained from the steps above and our MAGs (or contigs), we can search for homologue genes useing Diamond. 
 ```bash
@@ -105,11 +105,11 @@ qiime moshpit eggnog-diamond-search \
 ```
 </details>
 
-<details><summary><h3>HMMER</h3></summary>
+<details><summary><h3>HMMER Search</h3></summary>
 TODO
 </details>
 
-<details><summary><h3>MMseqs2</h3></summary>
+<details><summary><h3>MMseqs2 Search</h3></summary>
 TODO
 </details>
 </details>
