@@ -18,14 +18,14 @@ data
 ```
 
 ## Where to find `SampleData[Contigs]`
-- See [Generate MAGs from reads](./generate_mags_from_reads.md) tutorial for a full example. 
+- See [Generate MAGs from reads](https://github.com/bokulich-lab/q2-moshpit/wiki/Generate-MAGs-from-Reads) tutorial for a full example. 
 - Below we list actions in `q2-moshpit` and `q2-assembly` that have this semantic type as output, input, or both. 
 
 ### As Input
 - `qiime assambly index-contigs`
 - `qiime assambly evaluate-contigs`
-- `qiime moshpit eggnog-diamond-search` # TODO: Link to md page
-- [`qiime moshpit bin-contigs-metabat`](./bin-contigs-metabat.md)
+- [`qiime moshpit eggnog-diamond-search`](https://github.com/bokulich-lab/q2-moshpit/wiki/eggnog%E2%80%90diamond%E2%80%90search)
+- [`qiime moshpit bin-contigs-metabat`](https://github.com/bokulich-lab/q2-moshpit/wiki/bin%E2%80%90contigs%E2%80%90metabat)
 - `qiime moshpit classify-kraken2` # TODO: Link to md page
 
 ### As Output
