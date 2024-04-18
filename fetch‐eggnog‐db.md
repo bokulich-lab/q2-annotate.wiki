@@ -1,4 +1,4 @@
-Download the EggNOG annotation database.
+Download the eggNOG annotation database.
 > - At least 80 GB of storage space is required to run this action.
 > - For the full description of the action's inputs, outputs and parameters run `qiime moshpit fetch‐eggnog‐db --help` in the terminal.
 
@@ -6,7 +6,7 @@ Download the EggNOG annotation database.
 No inputs are required.
 
 ### Outputs
-- `eggnog-db` ([`ReferenceDB[Eggnog]`](https://github.com/bokulich-lab/q2-moshpit/wiki/ReferenceDB%5BEggnog%5D)): Eggnog annotation database.
+- `eggnog-db` ([`ReferenceDB[Eggnog]`](https://github.com/bokulich-lab/q2-moshpit/wiki/ReferenceDB%5BEggnog%5D)): eggNOG annotation database.
 
 ## Example Use
 ```bash
@@ -21,7 +21,7 @@ List of tutorials that involve this action.
 - [Functional Annotation of MAGs (or Contigs)](https://github.com/bokulich-lab/q2-moshpit/wiki/Functional-Annotation-of-MAGs-(or-Contigs))
 
 ## Links to Relevant Resources
-- [EggNOG webpage](http://eggnog5.embl.de/#/app/home)
+- [eggNOG webpage](http://eggnog5.embl.de/#/app/home)
 
 ## Citation
 ```

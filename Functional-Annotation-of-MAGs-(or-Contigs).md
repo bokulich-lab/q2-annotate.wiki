@@ -4,7 +4,7 @@ The process of functionally annotating your MAGs or contigs will involve several
 
 1. Downloading or building the reference database
 2. Searching your contigs or MAGs for homologs against a reference database
-3. Functionally annotating the search hits against the Eggnog database
+3. Functionally annotating the search hits against the eggNOG database
 
 <details><summary><h2>1. Downloading or Building the Reference Database</h2></summary>
 
@@ -26,9 +26,9 @@ qiime moshpit fetch-diamond-db \
 
 <details><summary><h4>Download Database for a Specific Taxon</h4></summary>
 
-Use the [`fetch-eggnog-proteins`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90eggnog%E2%80%90proteins) action to download and save the Eggnog protein database. 
+Use the [`fetch-eggnog-proteins`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90eggnog%E2%80%90proteins) action to download and save the eggNOG protein database. 
 > ⚠️ At least 18 GB of free storage space in your machine is required to run this.
-First, we must download the Eggnog protein sequence database.
+First, we must download the eggNOG protein sequence database.
 ```bash
 qiime moshpit fetch-eggnog-proteins \
    --o-eggnog-proteins eggnog_proteins.qza
@@ -118,7 +118,7 @@ TODO
 
 <details><summary><h2>3. Functional Annotation</h2></summary>
 
-Fetch the eggnog database with the [fetch‐eggnog‐db](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90eggnog%E2%80%90db) action. 
+Fetch the eggNOG database with the [fetch‐eggnog‐db](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90eggnog%E2%80%90db) action. 
 > ⚠️ At least 80 GB of storage space is required to run this action.
 ```bash
 qiime moshpit fetch-eggnog-db \
@@ -126,7 +126,7 @@ qiime moshpit fetch-eggnog-db \
    --verbose
 ```
 
-Annotate the hits from the previous stage against the EggNOG database. 
+Annotate the hits from the previous stage against the eggNOG database. 
 ```bash
 qiime moshpit eggnog-annotate \
    --i-eggnog-hits hits.qza \

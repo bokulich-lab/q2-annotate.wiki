@@ -1,4 +1,4 @@
-Downloads Eggnog protein database and stores it in an output artifact. 
+Downloads eggNOG protein database and stores it in an output artifact. 
 > - At least 18 GB of storage space is required to run this action.
 > - For the full description of the action's inputs, outputs and parameters run `qiime moshpit fetch-eggnog-proteins --help` in the terminal.
 
@@ -6,7 +6,7 @@ Downloads Eggnog protein database and stores it in an output artifact.
 No inputs are needed for this action.
 
 ## Outputs
-- `eggnog-proteins` ([`ReferenceDB[EggnogProteinSequences]`](https://github.com/bokulich-lab/q2-moshpit/wiki/ReferenceDB%5BEggnogProteinSequences%5D)): Eggnog protein database.
+- `eggnog-proteins` ([`ReferenceDB[EggnogProteinSequences]`](https://github.com/bokulich-lab/q2-moshpit/wiki/ReferenceDB%5BEggnogProteinSequences%5D)): eggNOG protein database.
 
 ## Tutorials
 List of tutorials that involve this action. 
