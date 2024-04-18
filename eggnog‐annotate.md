@@ -1,9 +1,9 @@
-Annotate hits.
-> For the full description of the action's inputs, outputs and parameters run `qiime moshpit eggnog‐annotate --help` in the terminal.
+Annotate hits using the EggNOG annotation database.
+> For the full description of the action's inputs, outputs, and parameters run `qiime moshpit eggnog‐annotate --help` in the terminal.
 
 ### Inputs
 - `eggnog-hits` ([`SampleData[BLAST6]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BBLAST6%5D)): Predicted hits (obtained from the [eggnog‐diamond‐search](https://github.com/bokulich-lab/q2-moshpit/wiki/eggnog%E2%80%90diamond%E2%80%90search) action).
-- `eggnog-db` ([`ReferenceDB[Eggnog]`](https://github.com/bokulich-lab/q2-moshpit/wiki/ReferenceDB%5BEggnog%5D)): Eggnog database (obtained from the [fetch‐eggnog‐db](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90eggnog%E2%80%90db) action).
+- `eggnog-db` ([`ReferenceDB[Eggnog]`](https://github.com/bokulich-lab/q2-moshpit/wiki/ReferenceDB%5BEggnog%5D)): Eggnog annotation database (obtained from the [fetch‐eggnog‐db](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90eggnog%E2%80%90db) action).
 
 ### Outputs
 - `ortholog-annotations` ([`FeatureData[NOG]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BNOG%5D)): TODO.
