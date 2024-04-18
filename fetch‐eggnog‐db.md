@@ -6,7 +6,7 @@ Download the EggNOG annotation database.
 No inputs are required.
 
 ### Outputs
-- `eggnog-db` ([`ReferenceDB[Eggnog]`](https://github.com/bokulich-lab/q2-moshpit/wiki/ReferenceDB%5BEggnog%5D)): Eggnog database.
+- `eggnog-db` ([`ReferenceDB[Eggnog]`](https://github.com/bokulich-lab/q2-moshpit/wiki/ReferenceDB%5BEggnog%5D)): Eggnog annotation database.
 
 ## Example Use
 ```bash
