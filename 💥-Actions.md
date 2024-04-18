@@ -16,7 +16,7 @@
 - [`fetch-ncbi-taxonomy`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90ncbi%E2%80%90taxonomy)
 
 ### Partition and Collate Actions
-TODO: into to these group of actions
+TODO: intro to this group of actions
 
 #### Partition
 - [`partition-orthologs`](https://github.com/bokulich-lab/q2-moshpit/wiki/partition%E2%80%90orthologs) TODO
