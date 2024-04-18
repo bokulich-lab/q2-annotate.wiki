@@ -12,7 +12,7 @@ Below we list some semantic types that are especially relevant to `q2-moshpit` a
 
 Lastly below you will find semantic types grouped by their corresponding [composite type](https://dev.qiime2.org/latest/storing-data/types/#:~:text=computers%20can%20use.-,Defining%20a%20Type,and%20dining%20utensils.%20Let%E2%80%99s%20define%20some%20composite%20types%20to%20group%20them%3A,-Dining%20%3D%20SemanticType), which is just another semantic type that is used to group related semantic types.
 
-## Encyclopedia
+## Semantic Types Documentation
 ### `SampleData`
 Data organized by sample.
 
