@@ -1,4 +1,4 @@
-List of actions available in `q2-mosphit`.
+## Documentation for `q2-mosphit` actions.
 
 - [`bin-contigs-metabat`](https://github.com/bokulich-lab/q2-moshpit/wiki/bin%E2%80%90contigs%E2%80%90metabat)
 - [`build-custom-diamond-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/build%E2%80%90custom%E2%80%90diamond%E2%80%90db)
@@ -13,4 +13,6 @@ List of actions available in `q2-mosphit`.
 - [`fetch-eggnog-proteins`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90eggnog%E2%80%90proteins)
 - [`fetch-ncbi-taxonomy`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90ncbi%E2%80%90taxonomy)
 
-Also, check out [this wiki page](asd) to find out how to import and extract data into/from Qiime2 artifacts. 
+## Relevant actions outside of `q2-mosphit`.
+Check out this wiki page to find out how to import and extract data into/from Qiime2 artifacts.
+- [`qiime tools import/extract`](https://github.com/bokulich-lab/q2-moshpit/wiki/Importing-and-Exporting-Data-into-Qiime2)
