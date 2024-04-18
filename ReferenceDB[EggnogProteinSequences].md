@@ -1,4 +1,4 @@
-eggNOG annotation database.
+eggNOG protein database.
 
 ## Artifact Format
 ```python
