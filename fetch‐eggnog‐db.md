@@ -26,7 +26,6 @@ List of tutorials that involve this action.
 ## Citation
 ```
 @article{key0,
-@article{key0,
  author = {Huerta-Cepas, Jaime and Szklarczyk, Damian and Heller, Davide and Hernández-Plaza, Ana and Forslund, Sofia K and Cook, Helen and Mende, Daniel R and Letunic, Ivica and Rattei, Thomas and Jensen, Lars J and von Mering, Christian and Bork, Peer},
  doi = {10.1093/nar/gky1085},
  issn = {0305-1048},
