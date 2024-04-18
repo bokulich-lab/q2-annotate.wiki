@@ -13,6 +13,6 @@
 - [`fetch-eggnog-proteins`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90eggnog%E2%80%90proteins)
 - [`fetch-ncbi-taxonomy`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90ncbi%E2%80%90taxonomy)
 
-### Relevant Actions Outside of `q2-mosphit`.
+### Relevant Actions Outside of `q2-mosphit`
 Check out this wiki page to find out how to import and extract data into/from Qiime2 artifacts.
 - [`qiime tools import/extract`](https://github.com/bokulich-lab/q2-moshpit/wiki/Importing-and-Exporting-Data-into-Qiime2)
