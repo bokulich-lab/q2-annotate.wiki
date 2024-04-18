@@ -12,3 +12,5 @@ List of actions available in `q2-mosphit`.
 - [`fetch-eggnog-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90eggnog%E2%80%90db)
 - [`fetch-eggnog-proteins`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90eggnog%E2%80%90proteins)
 - [`fetch-ncbi-taxonomy`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90ncbi%E2%80%90taxonomy)
+
+Also, check out [this wiki page](asd) to find out how to import and extract data into/from Qiime2 artifacts. 
