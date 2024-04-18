@@ -1,5 +1,5 @@
 Find homolog sequences in contigs or MAGs against a Diamond reference database.
-> - For the full description of the action's inputs, outputs and parameters run `qiime moshpit eggnog‐diamond‐search --help` in the terminal.
+> For the full description of the action's inputs, outputs and parameters run `qiime moshpit eggnog‐diamond‐search --help` in the terminal.
 
 ### Inputs
 - `sequences` ([`SampleData[Contigs]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BContigs%5D) | [`FeatureData[MAG]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BMAG%5D)): MAGs or contigs to search for homolog sequences against a Diamond database.
