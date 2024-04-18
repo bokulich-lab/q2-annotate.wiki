@@ -13,7 +13,7 @@ To get a list of all available formats run:
 qiime tools list-types
 ```
 
-## Export
+## Extract
 To export data simply take the artifact name and use the `qiime tools extract` command. E.g.
 ```bash
 qiime tools extract --input-path my_proteis.qza
