@@ -30,3 +30,6 @@ data
 ### As Input and Output
 - [`qiime moshpit partition-orthologs`](https://github.com/bokulich-lab/q2-moshpit/wiki/partition%E2%80%90orthologs)
 - [`qiime moshpit collate-orthologs`](https://github.com/bokulich-lab/q2-moshpit/wiki/collate%E2%80%90orthologs)
+
+## Relevant Resources
+- [BLAST Command Line Applications User Manual](https://www.ncbi.nlm.nih.gov/books/NBK279684/)
