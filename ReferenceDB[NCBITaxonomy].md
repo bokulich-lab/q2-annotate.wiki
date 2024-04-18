@@ -19,7 +19,7 @@ data
 └── prot.accession2taxid.gz
 ```
 
-## Where to find `ReferenceDB[NCBITaxonomy]]`
+## Where to find `ReferenceDB[NCBITaxonomy]`
 ### As Output
 - [`fetch-ncbi-taxonomy`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90ncbi%E2%80%90taxonomy)
 
