@@ -15,8 +15,8 @@
 
 #### Partition and Collate Actions
 TODO: into to these group of actions
-- [`qiime moshpit partition-orthologs`](https://github.com/bokulich-lab/q2-moshpit/wiki/partition%E2%80%90orthologs)
-- [`qiime moshpit collate-orthologs`](https://github.com/bokulich-lab/q2-moshpit/wiki/collate%E2%80%90orthologs)
+- [`qiime moshpit partition-orthologs`](https://github.com/bokulich-lab/q2-moshpit/wiki/partition%E2%80%90orthologs) TODO
+- [`qiime moshpit collate-orthologs`](https://github.com/bokulich-lab/q2-moshpit/wiki/collate%E2%80%90orthologs) TODO
 
 ### Relevant Actions Outside of `q2-mosphit`
 Check out this wiki page to find out how to import and extract data into/from Qiime2 artifacts.
