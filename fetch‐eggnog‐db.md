@@ -1,4 +1,4 @@
-Download the Eggnog database for functional annotation. 
+Download the EggNOG annotation database.
 > - At least 80 GB of storage space is required to run this action.
 > - For the full description of the action's inputs, outputs and parameters run `qiime moshpit fetch‐eggnog‐db --help` in the terminal.
 
