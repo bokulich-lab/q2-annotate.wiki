@@ -118,15 +118,15 @@ TODO
 
 <details><summary><h2>3. Functional Annotation</h2></summary>
 
-First, we need to fetch the eggnog database.
-
+Fetch the eggnog database with the [fetch‐eggnog‐db](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90eggnog%E2%80%90db) action. 
+> ⚠️ At least 80 GB of storage space is required to run this action.
 ```bash
 qiime moshpit fetch-eggnog-db \
    --o-eggnog-db eggnog.db \
    --verbose
 ```
 
-Then we can finally annotate the homologues we found in the previous stage against the database we just fetched. 
+Annotate the hits from the previous stage against the EggNOG database. 
 ```bash
 qiime moshpit eggnog-annotate \
    --i-eggnog-hits hits.qza \
