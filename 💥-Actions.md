@@ -4,19 +4,19 @@
 | ----------- | ----------- |
 | [`bin-contigs-metabat`](https://github.com/bokulich-lab/q2-moshpit/wiki/bin%E2%80%90contigs%E2%80%90metabat)      | This method uses MetaBAT 2 to bin contigs into MAGs.|
 | [`build-custom-diamond-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/build%E2%80%90custom%E2%80%90diamond%E2%80%90db)   | Creates a Diamond database from a custom protein database.|
-|[`build-eggnog-diamond-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/build%E2%80%90eggnog%E2%80%90diamond%E2%80%90db)||
-|[`classify-kaiju`](https://github.com/bokulich-lab/q2-moshpit/wiki/classify%E2%80%90kaiju) TODO||
-|[`dereplicate‐mags`](https://github.com/bokulich-lab/q2-moshpit/wiki/dereplicate%E2%80%90mags) TODO||
-|[`eggnog-annotate`](https://github.com/bokulich-lab/q2-moshpit/wiki/eggnog%E2%80%90annotate)||
-|[`eggnog-diamond-search`](https://github.com/bokulich-lab/q2-moshpit/wiki/eggnog%E2%80%90diamond%E2%80%90search)||
-|[`estimate-bracken`](https://github.com/bokulich-lab/q2-moshpit/wiki/estimate%E2%80%90bracken) TODO||
-|[`evaluate‐busco`](https://github.com/bokulich-lab/q2-moshpit/wiki/evaluate%E2%80%90busco)||
-|[`predict-genes-prodigal`](https://github.com/bokulich-lab/q2-moshpit/wiki/predict%E2%80%90genes%E2%80%90prodigal)||
-|[`fetch‐busco‐db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90busco%E2%80%90db)||
-|[`fetch-diamond-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90diamond%E2%80%90db)||
-|[`fetch-eggnog-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90eggnog%E2%80%90db)||
-|[`fetch-eggnog-proteins`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90eggnog%E2%80%90proteins)||
-|[`fetch-ncbi-taxonomy`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90ncbi%E2%80%90taxonomy)||
+|[`build-eggnog-diamond-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/build%E2%80%90eggnog%E2%80%90diamond%E2%80%90db)|Creates a Diamond database for a specific taxon.|
+|[`classify-kaiju`](https://github.com/bokulich-lab/q2-moshpit/wiki/classify%E2%80%90kaiju) TODO|TODO|
+|[`dereplicate‐mags`](https://github.com/bokulich-lab/q2-moshpit/wiki/dereplicate%E2%80%90mags) TODO|TODO|
+|[`eggnog-annotate`](https://github.com/bokulich-lab/q2-moshpit/wiki/eggnog%E2%80%90annotate)|Annotate hits using the eggNOG annotation database.|
+|[`eggnog-diamond-search`](https://github.com/bokulich-lab/q2-moshpit/wiki/eggnog%E2%80%90diamond%E2%80%90search)|Find homolog sequences in contigs or MAGs against a Diamond reference database.|
+|[`estimate-bracken`](https://github.com/bokulich-lab/q2-moshpit/wiki/estimate%E2%80%90bracken) TODO|TODO|
+|[`evaluate‐busco`](https://github.com/bokulich-lab/q2-moshpit/wiki/evaluate%E2%80%90busco)|This action uses BUSCO to assess the quality of assembled MAGs and generates visualizations summarizing the results.|
+|[`predict-genes-prodigal`](https://github.com/bokulich-lab/q2-moshpit/wiki/predict%E2%80%90genes%E2%80%90prodigal)|This action uses Prodigal for gene prediction.|
+|[`fetch‐busco‐db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90busco%E2%80%90db)|Downloads BUSCO database for the specified lineage.|
+|[`fetch-diamond-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90diamond%E2%80%90db)|Downloads the full diamond reference database and stores it in the output artifact.|
+|[`fetch-eggnog-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90eggnog%E2%80%90db)|Download the eggNOG annotation database.|
+|[`fetch-eggnog-proteins`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90eggnog%E2%80%90proteins)|Downloads eggNOG protein database.|
+|[`fetch-ncbi-taxonomy`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90ncbi%E2%80%90taxonomy)|Downloads NCBI reference taxonomy.|
 
 ### Partition and Collate Actions
 #### Partition
@@ -24,23 +24,24 @@ Partition-actions take artifacts that contain multiple files (from different fas
 
 | Action      | Description |
 | ----------- | ----------- |
-|[`partition-orthologs`](https://github.com/bokulich-lab/q2-moshpit/wiki/partition%E2%80%90orthologs) TODO||
-|[`partition‐sample‐data‐mags`](https://github.com/bokulich-lab/q2-moshpit/wiki/partition%E2%80%90sample%E2%80%90data%E2%80%90mags) TODO||
-|[`partition‐feature‐data‐mags`](https://github.com/bokulich-lab/q2-moshpit/wiki/partition%E2%80%90feature%E2%80%90data%E2%80%90mags) TODO||
+|[`partition-orthologs`](https://github.com/bokulich-lab/q2-moshpit/wiki/partition%E2%80%90orthologs) TODO|TODO|
+|[`partition‐sample‐data‐mags`](https://github.com/bokulich-lab/q2-moshpit/wiki/partition%E2%80%90sample%E2%80%90data%E2%80%90mags) TODO|TODO|
+|[`partition‐feature‐data‐mags`](https://github.com/bokulich-lab/q2-moshpit/wiki/partition%E2%80%90feature%E2%80%90data%E2%80%90mags) TODO|TODO|
 
 #### Collate
 The collate-actions do the exact opposite. They take a collection of artifacts of the same semantic type and aggregate them into one artifact. Usually one uses these actions after having partitioned and processed data to collect it again under the same file. 
 
 | Action      | Description |
 | ----------- | ----------- |
-|[`collate-orthologs`](https://github.com/bokulich-lab/q2-moshpit/wiki/collate%E2%80%90orthologs) TODO||
-|[`collate-annotations`](https://github.com/bokulich-lab/q2-moshpit/wiki/collate%E2%80%90annotation) TODO||
-|[`collate‐sample‐data‐mags`](https://github.com/bokulich-lab/q2-moshpit/wiki/collate%E2%80%90sample%E2%80%90data%E2%80%90mags) TODO||
-|[`collate‐feature‐data‐mags`](https://github.com/bokulich-lab/q2-moshpit/wiki/collate%E2%80%90feature%E2%80%90data%E2%80%90mags) TODO||
+|[`collate-orthologs`](https://github.com/bokulich-lab/q2-moshpit/wiki/collate%E2%80%90orthologs) TODO|TODO|
+|[`collate-annotations`](https://github.com/bokulich-lab/q2-moshpit/wiki/collate%E2%80%90annotation) TODO|TODO|
+|[`collate‐sample‐data‐mags`](https://github.com/bokulich-lab/q2-moshpit/wiki/collate%E2%80%90sample%E2%80%90data%E2%80%90mags) TODO|TODO|
+|[`collate‐feature‐data‐mags`](https://github.com/bokulich-lab/q2-moshpit/wiki/collate%E2%80%90feature%E2%80%90data%E2%80%90mags) TODO|TODO|
 
 ## Relevant Actions Outside of `q2-mosphit`
 Check out this wiki page to find out how to import and extract data into/from Qiime2 artifacts.
 
 | Action      | Description |
 | ----------- | ----------- |
-|[`qiime tools import/extract`](https://github.com/bokulich-lab/q2-moshpit/wiki/Importing-and-Exporting-Data-into-Qiime2)||
+|[`qiime tools import`](https://github.com/bokulich-lab/q2-moshpit/wiki/Importing-and-Exporting-Data-into-Qiime2#import)|Import data into a Qimme2 artifact.|
+|[`qiime tools extract`](https://github.com/bokulich-lab/q2-moshpit/wiki/Importing-and-Exporting-Data-into-Qiime2#extract)|Extract data from a Qiim2 artifact.|
