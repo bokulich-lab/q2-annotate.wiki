@@ -25,7 +25,7 @@ Partition-actions take artifacts that contain multiple files (from different fas
 | Action      | Description |
 | ----------- | ----------- |
 |[`partition-orthologs`](https://github.com/bokulich-lab/q2-moshpit/wiki/partition%E2%80%90orthologs)|Partition a [`SampleData[BLAST6]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BBLAST6%5D) artifact.|
-|[`partition‐sample‐data‐mags`](https://github.com/bokulich-lab/q2-moshpit/wiki/partition%E2%80%90sample%E2%80%90data%E2%80%90mags)|TODO|
+|[`partition‐sample‐data‐mags`](https://github.com/bokulich-lab/q2-moshpit/wiki/partition%E2%80%90sample%E2%80%90data%E2%80%90mags)|Partition a [`SampleData[MAGs]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BMAGs%5D) artifact.|
 |[`partition‐feature‐data‐mags`](https://github.com/bokulich-lab/q2-moshpit/wiki/partition%E2%80%90feature%E2%80%90data%E2%80%90mags)|TODO|
 
 #### Collate
