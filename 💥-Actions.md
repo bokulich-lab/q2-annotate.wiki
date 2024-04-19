@@ -1,6 +1,6 @@
 ## Documentation for `q2-mosphit` Actions
 
-| <div style="width:290px">property</div> | Description |
+| <div style="width:490px">Action</div> | Description |
 | ----------- | ----------- |
 | [`bin-contigs-metabat`](https://github.com/bokulich-lab/q2-moshpit/wiki/bin%E2%80%90contigs%E2%80%90metabat)      | This method uses MetaBAT 2 to bin contigs into MAGs.|
 | [`build-custom-diamond-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/build%E2%80%90custom%E2%80%90diamond%E2%80%90db)   | Creates a Diamond database from a custom protein database.|
