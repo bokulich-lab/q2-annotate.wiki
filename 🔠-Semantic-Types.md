@@ -42,3 +42,6 @@ TODO: Small description of `GenomeData` composite type.
 - [`GenomeData[Loci]`](https://github.com/bokulich-lab/q2-moshpit/wiki/GenomeData%5BLoci%5D)
 - [`GenomeData[Genes]`](https://github.com/bokulich-lab/q2-moshpit/wiki/GenomeData%5BGenes%5D)
 - [`GenomeData[Proteins]`](https://github.com/bokulich-lab/q2-moshpit/wiki/GenomeData%5BProteins%5D)
+
+### Varia
+- [`DistanceMatrix`](lhjk)
