@@ -9,7 +9,7 @@ This method dereplicates MAGs from multiple samples using distances between them
 
 ### Outputs
 - `dereplicated_mags` ([`FeatureData[MAG]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BMAG%5D)): Dereplicated MAGs.
-- `feature_table` (FeatureTable[PresenceAbsence]): Mapping between MAGs and samples.
+- `feature_table` ([`FeatureTable[PresenceAbsence]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureTable%5BPresenceAbsence%5D)): Mapping between MAGs and samples.
 
 ## Example Use
 ```bash
