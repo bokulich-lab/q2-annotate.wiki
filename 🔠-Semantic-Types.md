@@ -44,4 +44,4 @@ TODO: Small description of `GenomeData` composite type.
 - [`GenomeData[Proteins]`](https://github.com/bokulich-lab/q2-moshpit/wiki/GenomeData%5BProteins%5D)
 
 ### Varia
-- [`DistanceMatrix`](lhjk)
+- [`DistanceMatrix`](https://github.com/bokulich-lab/q2-moshpit/wiki/DistanceMatrix) TODO
