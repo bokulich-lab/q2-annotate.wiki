@@ -9,7 +9,7 @@ Partition a `SampleData[BLAST6]` artifact into smaller `SampleData[BLAST6]` arti
 - `num_partitions` (Int): Number of partitions to create.
 
 ### Outputs
-- `partitioned_orthologs` ([`SampleData[BLAST6]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BBLAST6%5D)): Partitioned BLAST6 reports.
+- `partitioned_orthologs` ([`Collection[SampleData[BLAST6]]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BBLAST6%5D)): Partitioned BLAST6 reports.
 
 ## Example Use
 ```bash
