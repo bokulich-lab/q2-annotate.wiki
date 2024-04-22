@@ -22,7 +22,7 @@ Data organized by sample.
 - [`SampleData[SequencesWithQuality]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BSequencesWithQuality%5D) TODO
 - [`SampleData[PairedEndSequencesWithQuality]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BPairedEndSequencesWithQuality%5D) TODO
 - [`SampleData[Kraken2Reports]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BKraken2Reports%5D) TODO
-[`SampleData[Kraken2Outputs]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BKraken2Outputs%5D) TODO
+- [`SampleData[Kraken2Outputs]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BKraken2Outputs%5D) TODO
 
 ### `FeatureData`
 Data organized by feature (e.g. MAGs, sequences, taxonomy).
