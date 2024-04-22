@@ -34,3 +34,4 @@ data
 ## Where to find `SampleData[SequencesWithQuality]`
 ### As Input
 - [`classify-kraken2`](https://github.com/bokulich-lab/q2-moshpit/wiki/classify%E2%80%90kraken2)
+- [`classify-kaiju`](https://github.com/bokulich-lab/q2-moshpit/wiki/classify%E2%80%90kaiju)
