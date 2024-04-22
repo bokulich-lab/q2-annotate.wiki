@@ -10,9 +10,8 @@ Takes a collection of `FeatureData[NOG]`s and collates them into a single artifa
 
 ## Example Use
 ```bash
-qiime moshpit collate‐orthologs \
+qiime moshpit collate‐annotations \
    --i-mags annotations.qza \
-   --p-num_partitions 2
    --o-partitioned_mags collated_annotations.qza \
    --verbose
 ```
