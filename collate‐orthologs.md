@@ -1,18 +1,17 @@
-Takes a collection of `FeatureData[NOG]`s and collates them into a single artifact.
+Takes a collection of `SampleData[BLAST6]`s and collates them into a single artifact.
 
 > For the full description of the action's inputs, outputs, and parameters run `qiime moshpit collate‐orthologs --help` in the terminal.
 
 ### Inputs
-- `ortholog_annotations` ([`List[FeatureData[NOG]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BNOG%5D)): Collection of ortholog annotations.
+- `orthologs` ([`List[SampleData[BLAST6]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BBLAST6%5D)): Orthologs to collate.
 
 ### Outputs
-- `collated_annotations` ([`FeatureData[NOG]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BNOG%5D)): Collated ortholog annotations.
+- `collated_orthologs` ([`SampleData[BLAST6]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BBLAST6%5D)): Collated orthologs.
 
 ## Example Use
 ```bash
 qiime moshpit collate‐orthologs \
-   --i-mags annotations.qza \
-   --p-num_partitions 2
-   --o-partitioned_mags collated_annotations.qza \
+   --i-orthologs orthologs.qza \
+   --o-collated_orthologs collated_orthologs.qza \
    --verbose
 ```
