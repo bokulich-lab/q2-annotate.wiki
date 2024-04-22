@@ -26,7 +26,7 @@ Partition-actions take artifacts that contain multiple files (from different fas
 | ----------- | ----------- |
 |[`partition-orthologs`](https://github.com/bokulich-lab/q2-moshpit/wiki/partition%E2%80%90orthologs)|Partition a [`SampleData[BLAST6]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BBLAST6%5D) artifact.|
 |[`partition‐sample‐data‐mags`](https://github.com/bokulich-lab/q2-moshpit/wiki/partition%E2%80%90sample%E2%80%90data%E2%80%90mags)|Partition a [`SampleData[MAGs]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BMAGs%5D) artifact.|
-|[`partition‐feature‐data‐mags`](https://github.com/bokulich-lab/q2-moshpit/wiki/partition%E2%80%90feature%E2%80%90data%E2%80%90mags)|TODO|
+|[`partition‐feature‐data‐mags`](https://github.com/bokulich-lab/q2-moshpit/wiki/partition%E2%80%90feature%E2%80%90data%E2%80%90mags)|Partition a [`FeatureData[MAG]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BMAG%5D) artifact.|
 
 #### Collate
 The collate-actions do the exact opposite. They take a collection of artifacts of the same semantic type and aggregate them into one artifact. Usually one uses these actions after having partitioned and processed data to collect it again under the same file. 
