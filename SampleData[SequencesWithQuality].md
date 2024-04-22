@@ -26,9 +26,9 @@ class CasavaOneEightSingleLanePerSampleDirFmt(model.DirectoryFormat):
 data
 ├── metadata.yml
 ├── MANIFEST
-├── <sample_id>.fastq.qz
+├── <sample_id>_<barcode_id>_L<lane_number>_R<read_number>.fastq.gz
 ⋮
-└── <sample_id>.fastq.qz
+└── <sample_id>_<barcode_id>_L<lane_number>_R<read_number>.fastq.gz
 ```
 
 ## Where to find `SampleData[SequencesWithQuality]`
