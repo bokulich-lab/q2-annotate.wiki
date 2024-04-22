@@ -3,13 +3,13 @@ Perform read abundance re-estimation using Bracken.
 > For the full description of the action's inputs, outputs, and parameters run `qiime moshpit estimate‐bracken --help` in the terminal.
 
 ### Inputs
-- `kraken_reports` ([`SampleData[Kraken2Reports % Properties('reads')]`](.)): Reports produced by Kraken2.
-- `bracken_db` ([`BrackenDB`](.)): Bracken database.
+- `kraken_reports` ([`SampleData[Kraken2Reports % Properties('reads')]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BKraken2Reports%5D)): Reports produced by Kraken2.
+- `bracken_db` ([`BrackenDB`](https://github.com/bokulich-lab/q2-moshpit/wiki/BrackenDB)): Bracken database.
 
 ### Outputs
-- `reports` ([`SampleData[Kraken2Reports % Properties('bracken')]`]()): Reports modified by Bracken.'
-- `taxonomy` ([`FeatureData[Taxonomy])`]()): TODO
-- `table` ([`FeatureTable[Frequency]`]()): TODO
+- `reports` ([`SampleData[Kraken2Reports % Properties('bracken')]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BKraken2Reports%5D)): Reports modified by Bracken.'
+- `taxonomy` ([`FeatureData[Taxonomy])`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BTaxonomy%5D)): TODO
+- `table` ([`FeatureTable[Frequency]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureTable%5BFrequency%5D)): TODO
 
 ## Example Use
 ```bash
