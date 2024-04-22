@@ -21,7 +21,7 @@ Qiime2 actions are programs that fetch, transform, or analyze data. Keep in mind
 
 ### Partition and Collate Actions
 #### Partition
-Partition-actions take artifacts that contain multiple files (from different fasta files from different samples for example or different fasta files for the same sample) and create several (of the same semantic type) with a subset of the initial files. This action is often useful when looking to run the same action in parallel with smaller chunks of the input. 
+Partition-actions take artifacts that contain multiple files (e.g. different fasta files from different samples or different fasta files for the same sample) and create several artifacts with a subset of the initial files (e.g. one fasta file per artifact). This action is often useful when looking to run the same action in parallel with smaller chunks of the input. 
 
 | Action      | Description |
 | ----------- | ----------- |
