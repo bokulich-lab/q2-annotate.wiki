@@ -33,6 +33,7 @@ Reference databases (needed to run several actions).
 - [`ReferenceDB[NCBITaxonomy]`](https://github.com/bokulich-lab/q2-moshpit/wiki/ReferenceDB%5BNCBITaxonomy%5D)
 - [`KaijuDB`](https://github.com/bokulich-lab/q2-moshpit/wiki/KaijuDB) TODO
 - [`BrackenDB`](https://github.com/bokulich-lab/q2-moshpit/wiki/BrackenDB) TODO
+- [`Kraken2DB`](https://github.com/bokulich-lab/q2-moshpit/wiki/Kraken2DB) TODO
 
 ### `FeatureData`
 Data organized by feature (e.g. MAGs, sequences, taxonomy).
