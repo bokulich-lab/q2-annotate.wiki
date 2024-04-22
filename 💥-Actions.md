@@ -1,4 +1,5 @@
 ## Documentation for `q2-mosphit` Actions
+Qiime2 actions are programs that fetch, transform, or analyze data. Keep in mind that normal data files cannot be used as input to actions. Data must be in the form of artifacts. Read more about artifacts and semantic types in the [Semantic Types page](https://github.com/bokulich-lab/q2-moshpit/wiki/%F0%9F%94%A0-Semantic-Types), or check out the [page on how to import data into a Qiime2 artifact](https://github.com/bokulich-lab/q2-moshpit/wiki/Importing-and-Exporting-Data-into-Qiime2#import). 
 
 | Action | Description |
 | ----------- | ----------- |
