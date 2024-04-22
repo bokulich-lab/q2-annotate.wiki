@@ -1,5 +1,7 @@
 ## Documentation for `q2-mosphit` Actions
-Qiime2 actions are programs that fetch, transform, or analyze data. Keep in mind that normal data files cannot be used as input to actions. Data must be in the form of artifacts. Read more about artifacts and semantic types in the [Semantic Types page](https://github.com/bokulich-lab/q2-moshpit/wiki/%F0%9F%94%A0-Semantic-Types), or check out the [page on how to import data into a Qiime2 artifact](https://github.com/bokulich-lab/q2-moshpit/wiki/Importing-and-Exporting-Data-into-Qiime2#import). 
+Qiime2 actions are programs that fetch, transform, or analyze data. Keep in mind that normal data files cannot be used as input to actions. Data must be in the form of artifacts. Read more about artifacts and semantic types in the [Semantic Types page](https://github.com/bokulich-lab/q2-moshpit/wiki/%F0%9F%94%A0-Semantic-Types), or check out the [page on how to import data into a Qiime2 artifact](https://github.com/bokulich-lab/q2-moshpit/wiki/Importing-and-Exporting-Data-into-Qiime2#import).
+
+Below we list the actions available in `q2-mosphit`. Each action has its dedicated wiki page where you will find input and output descriptions, example use, and citations. Some also contain links to relevant resources. 
 
 | Action | Description |
 | ----------- | ----------- |
@@ -10,7 +12,7 @@ Qiime2 actions are programs that fetch, transform, or analyze data. Keep in mind
 |[`dereplicate‐mags`](https://github.com/bokulich-lab/q2-moshpit/wiki/dereplicate%E2%80%90mags)|Dereplicate MAGs from multiple samples.|
 |[`eggnog-annotate`](https://github.com/bokulich-lab/q2-moshpit/wiki/eggnog%E2%80%90annotate)|Annotate hits using the eggNOG annotation database.|
 |[`eggnog-diamond-search`](https://github.com/bokulich-lab/q2-moshpit/wiki/eggnog%E2%80%90diamond%E2%80%90search)|Find homolog sequences in contigs or MAGs against a Diamond database.|
-|[`estimate-bracken`](https://github.com/bokulich-lab/q2-moshpit/wiki/estimate%E2%80%90bracken)|TODO|
+|[`estimate-bracken`](https://github.com/bokulich-lab/q2-moshpit/wiki/estimate%E2%80%90bracken)|Perform read abundance re-estimation using Bracken.|
 |[`evaluate‐busco`](https://github.com/bokulich-lab/q2-moshpit/wiki/evaluate%E2%80%90busco)|Use BUSCO to assess the quality of assembled MAGs.|
 |[`predict-genes-prodigal`](https://github.com/bokulich-lab/q2-moshpit/wiki/predict%E2%80%90genes%E2%80%90prodigal)|This action uses Prodigal for gene prediction.|
 |[`fetch‐busco‐db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90busco%E2%80%90db)|Downloads BUSCO database for the specified lineage.|
@@ -46,3 +48,4 @@ Check out this wiki page to find out how to import and extract data into/from Qi
 | ----------- | ----------- |
 |[`qiime tools import`](https://github.com/bokulich-lab/q2-moshpit/wiki/Importing-and-Exporting-Data-into-Qiime2#import)|Import data into a Qimme2 artifact.|
 |[`qiime tools extract`](https://github.com/bokulich-lab/q2-moshpit/wiki/Importing-and-Exporting-Data-into-Qiime2#extract)|Extract data from a Qiim2 artifact.|
+|[`qiime tools citations`](https://github.com/bokulich-lab/q2-moshpit/wiki/qiime-tools-citations)|List citations relevant to the creation of an artifact.|
