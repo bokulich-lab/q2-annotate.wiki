@@ -25,7 +25,7 @@ These actions fetch or build databases that will be used as input in other actio
 | ----------- | ----------- |
 | [`build-custom-diamond-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/build%E2%80%90custom%E2%80%90diamond%E2%80%90db)   | Creates a Diamond database from a custom protein database.|
 |[`build-eggnog-diamond-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/build%E2%80%90eggnog%E2%80%90diamond%E2%80%90db)|Creates a Diamond database for a specific taxon.|
-|[`build-kraken-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/build%E2%80%90kraken%E2%80%90db)|TODO|
+|[`build-kraken-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/build%E2%80%90kraken%E2%80%90db)|Build Kraken 2 database.|
 |[`fetch‐busco‐db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90busco%E2%80%90db)|Downloads BUSCO database for the specified lineage.|
 |[`fetch-diamond-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90diamond%E2%80%90db)|Downloads the full diamond reference database.|
 |[`fetch-eggnog-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90eggnog%E2%80%90db)|Download the eggNOG annotation database.|
