@@ -20,7 +20,7 @@ Data organized by sample.
 - [`SampleData[Contigs]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BContigs%5D)
 - [`SampleData[BLAST6]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BBLAST6%5D)
 - [`SampleData[SequencesWithQuality]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BSequencesWithQuality%5D)
-- [`SampleData[PairedEndSequencesWithQuality]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BPairedEndSequencesWithQuality%5D) TODO
+- [`SampleData[PairedEndSequencesWithQuality]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BPairedEndSequencesWithQuality%5D)
 - [`SampleData[Kraken2Reports]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BKraken2Reports%5D) TODO
 - [`SampleData[Kraken2Outputs]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BKraken2Outputs%5D) TODO
 
