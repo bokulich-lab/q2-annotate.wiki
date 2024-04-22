@@ -1,5 +1,5 @@
 ## A Short Introduction to Semantic Types
-Inputs and outputs in Qiime2 are compressed files with specific structures and contents. Only these special zip files (called **artifacts** in Qiime 2 terminology) can be used or produced by Qiime2 **actions**, which are programs that fetch, transform, or analyze the data contained in the artifacts. The structure and contents of a given artifact are constrained by its associated semantic type. Qiime2 uses semantic types to check that only valid inputs are used and/or that valid outputs are produced for a given action. 
+Inputs and outputs in Qiime2 are compressed files with specific structures and contents. Only these special compressed files (called **artifacts** in Qiime 2 terminology) can be used or produced by Qiime2 **actions**, which are programs that fetch, transform, or analyze the data contained in the artifacts. The structure and contents of a given artifact are constrained by its associated semantic type. Qiime2 uses semantic types to check that only valid inputs are used and/or that valid outputs are produced for a given action. 
 
 > See Qiime2 Documentation on [semantic types](https://docs.qiime2.org/2024.2/semantic-types/) and [actions](https://docs.qiime2.org/2024.2/concepts/#methods-and-visualizers:~:text=Methods%20and%20visualizers%C2%B6) for more information.
 
