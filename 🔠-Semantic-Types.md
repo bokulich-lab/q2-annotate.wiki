@@ -19,8 +19,8 @@ Data organized by sample.
 - [`SampleData[MAGs]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BMAGs%5D)
 - [`SampleData[Contigs]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BContigs%5D)
 - [`SampleData[BLAST6]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BBLAST6%5D)
-- [`SampleData[SequencesWithQuality]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BSequencesWithQuality%5D)
-- [`SampleData[PairedEndSequencesWithQuality]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BPairedEndSequencesWithQuality%5D)
+- [`SampleData[SequencesWithQuality]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BSequencesWithQuality%5D) TODO
+- [`SampleData[PairedEndSequencesWithQuality]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BPairedEndSequencesWithQuality%5D) TODO
 
 ### `ReferenceDB`
 Reference databases (needed to run several actions).
@@ -30,7 +30,7 @@ Reference databases (needed to run several actions).
 - [`ReferenceDB[Eggnog]`](https://github.com/bokulich-lab/q2-moshpit/wiki/ReferenceDB%5BEggnog%5D)
 - [`ReferenceDB[EggnogProteinSequences]`](https://github.com/bokulich-lab/q2-moshpit/wiki/ReferenceDB%5BEggnogProteinSequences%5D)
 - [`ReferenceDB[NCBITaxonomy]`](https://github.com/bokulich-lab/q2-moshpit/wiki/ReferenceDB%5BNCBITaxonomy%5D)
-- [`KaijuDB`](todo)
+- [`KaijuDB`](https://github.com/bokulich-lab/q2-moshpit/wiki/KaijuDB) TODO
 
 ### `FeatureData`
 Data organized by feature (e.g. MAGs, sequences, taxonomy).
