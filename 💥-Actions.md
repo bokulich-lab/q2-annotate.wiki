@@ -1,25 +1,37 @@
 ## Documentation for `q2-mosphit` Actions
-Qiime2 actions are programs that fetch, transform, or analyze data. Keep in mind that normal data files cannot be used as input to actions. Data must be in the form of artifacts. Read more about artifacts and semantic types in the [Semantic Types page](https://github.com/bokulich-lab/q2-moshpit/wiki/%F0%9F%94%A0-Semantic-Types), or check out the [page on how to import data into a Qiime2 artifact](https://github.com/bokulich-lab/q2-moshpit/wiki/Importing-and-Exporting-Data-into-Qiime2#import).
+Qiime2 actions are programs that fetch, transform, or analyze data. Keep in mind that normal data files cannot be used as input to actions. Data must be in the form of artifacts. Read more about artifacts and semantic types in the [Semantic Types page](https://github.com/bokulich-lab/q2-moshpit/wiki/%F0%9F%94%A0-Semantic-Types) or in the [Qimme2 documentation](https://docs.qiime2.org/2024.2/glossary/#:~:text=artifact,with%20other%20software).
 
 Below we list the actions available in `q2-mosphit`. Each action has its dedicated wiki page where you will find input and output descriptions, example use, and citations. Some also contain links to relevant resources. 
+
+### Analysis Actions
+The following actions perform some kind of analysis on the input data.
 
 | Action | Description |
 | ----------- | ----------- |
 | [`bin-contigs-metabat`](https://github.com/bokulich-lab/q2-moshpit/wiki/bin%E2%80%90contigs%E2%80%90metabat)      | This method uses MetaBAT 2 to bin contigs into MAGs.|
-| [`build-custom-diamond-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/build%E2%80%90custom%E2%80%90diamond%E2%80%90db)   | Creates a Diamond database from a custom protein database.|
-|[`build-eggnog-diamond-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/build%E2%80%90eggnog%E2%80%90diamond%E2%80%90db)|Creates a Diamond database for a specific taxon.|
 |[`classify-kaiju`](https://github.com/bokulich-lab/q2-moshpit/wiki/classify%E2%80%90kaiju)|Classify reads using Kaiju.|
+|[`classify-kraken2`](https://github.com/bokulich-lab/q2-moshpit/wiki/classify%E2%80%90kraken2)|TODO|
 |[`dereplicate‐mags`](https://github.com/bokulich-lab/q2-moshpit/wiki/dereplicate%E2%80%90mags)|Dereplicate MAGs from multiple samples.|
 |[`eggnog-annotate`](https://github.com/bokulich-lab/q2-moshpit/wiki/eggnog%E2%80%90annotate)|Annotate hits using the eggNOG annotation database.|
 |[`eggnog-diamond-search`](https://github.com/bokulich-lab/q2-moshpit/wiki/eggnog%E2%80%90diamond%E2%80%90search)|Find homolog sequences in contigs or MAGs against a Diamond database.|
 |[`estimate-bracken`](https://github.com/bokulich-lab/q2-moshpit/wiki/estimate%E2%80%90bracken)|Perform read abundance re-estimation using Bracken.|
 |[`evaluate‐busco`](https://github.com/bokulich-lab/q2-moshpit/wiki/evaluate%E2%80%90busco)|Use BUSCO to assess the quality of assembled MAGs.|
 |[`predict-genes-prodigal`](https://github.com/bokulich-lab/q2-moshpit/wiki/predict%E2%80%90genes%E2%80%90prodigal)|This action uses Prodigal for gene prediction.|
+
+### Build or Fetch Database Actions
+These actions fetch or build databases that will be used as input in other actions. 
+
+| Action | Description |
+| ----------- | ----------- |
+| [`build-custom-diamond-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/build%E2%80%90custom%E2%80%90diamond%E2%80%90db)   | Creates a Diamond database from a custom protein database.|
+|[`build-eggnog-diamond-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/build%E2%80%90eggnog%E2%80%90diamond%E2%80%90db)|Creates a Diamond database for a specific taxon.|
+|[`build-kraken-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/build%E2%80%90kraken%E2%80%90db)|TODO|
 |[`fetch‐busco‐db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90busco%E2%80%90db)|Downloads BUSCO database for the specified lineage.|
 |[`fetch-diamond-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90diamond%E2%80%90db)|Downloads the full diamond reference database.|
 |[`fetch-eggnog-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90eggnog%E2%80%90db)|Download the eggNOG annotation database.|
 |[`fetch-eggnog-proteins`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90eggnog%E2%80%90proteins)|Downloads eggNOG protein database.|
 |[`fetch-ncbi-taxonomy`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90ncbi%E2%80%90taxonomy)|Downloads NCBI reference taxonomy.|
+|[`inspect-kraken2-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/inspect%E2%80%90kraken2%E2%80%90db)|TODO|
 
 ### Partition and Collate Actions
 #### Partition
@@ -41,8 +53,8 @@ The collate-actions do the exact opposite. They take a collection of artifacts o
 |[`collate‐sample‐data‐mags`](https://github.com/bokulich-lab/q2-moshpit/wiki/collate%E2%80%90sample%E2%80%90data%E2%80%90mags)|Collate [`SampleData[MAGs]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BMAGs%5D)s.|
 |[`collate‐feature‐data‐mags`](https://github.com/bokulich-lab/q2-moshpit/wiki/collate%E2%80%90feature%E2%80%90data%E2%80%90mags)|Collate [`FeatureData[MAG]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BMAG%5D)s.|
 
-## Relevant Actions Outside of `q2-mosphit`
-Check out this wiki page to find out how to import and extract data into/from Qiime2 artifacts.
+### Relevant Actions Outside of `q2-mosphit`
+The Qimme2 CLI offers some very useful tools for you to interact, create, and inspect artifacts. We list some that we think are particularly relevant.
 
 | Action      | Description |
 | ----------- | ----------- |
