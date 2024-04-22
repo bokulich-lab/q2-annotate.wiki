@@ -33,8 +33,8 @@ The collate-actions do the exact opposite. They take a collection of artifacts o
 
 | Action      | Description |
 | ----------- | ----------- |
-|[`collate-orthologs`](https://github.com/bokulich-lab/q2-moshpit/wiki/collate%E2%80%90orthologs)|Collate a collection of [`FeatureData[NOG]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BNOG%5D)s.|
-|[`collate-annotations`](https://github.com/bokulich-lab/q2-moshpit/wiki/collate%E2%80%90annotation)|TODO|
+|[`collate-orthologs`](https://github.com/bokulich-lab/q2-moshpit/wiki/collate%E2%80%90orthologs)|TODO|
+|[`collate-annotations`](https://github.com/bokulich-lab/q2-moshpit/wiki/collate%E2%80%90annotation)|Collate a collection of [`FeatureData[NOG]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BNOG%5D)s.|
 |[`collate‐sample‐data‐mags`](https://github.com/bokulich-lab/q2-moshpit/wiki/collate%E2%80%90sample%E2%80%90data%E2%80%90mags)|TODO|
 |[`collate‐feature‐data‐mags`](https://github.com/bokulich-lab/q2-moshpit/wiki/collate%E2%80%90feature%E2%80%90data%E2%80%90mags)|TODO|
 
