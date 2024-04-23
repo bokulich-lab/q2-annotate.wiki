@@ -56,5 +56,5 @@ Reference databases (needed to run several actions).
 - [`Kraken2DB`](https://github.com/bokulich-lab/q2-moshpit/wiki/Kraken2DB)
 
 ### Varia
-- [`DistanceMatrix`](https://github.com/bokulich-lab/q2-moshpit/wiki/DistanceMatrix) TODO
-- [`Kraken2DBReport`](https://github.com/bokulich-lab/q2-moshpit/wiki/Kraken2DBReport) TODO
+- [`DistanceMatrix`](https://github.com/bokulich-lab/q2-moshpit/wiki/DistanceMatrix)
+- [`Kraken2DBReport`](https://github.com/bokulich-lab/q2-moshpit/wiki/Kraken2DBReport)
