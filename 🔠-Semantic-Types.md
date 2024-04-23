@@ -41,7 +41,7 @@ TODO: Small description of `GenomeData` composite type.
 
 ### `FeatureTable`
 - [`FeatureTable[Frequency]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureTable%5BFrequency%5D)
-- [`FeatureTable[PresenceAbsence]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureTable%5BPresenceAbsence%5D) TODO
+- [`FeatureTable[PresenceAbsence]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureTable%5BPresenceAbsence%5D)
 
 ### `ReferenceDB`
 Reference databases (needed to run several actions).
