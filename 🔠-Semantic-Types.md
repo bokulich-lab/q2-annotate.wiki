@@ -31,7 +31,7 @@ Data organized by feature (e.g. MAGs, sequences, taxonomy).
 - [`FeatureData[NOG]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BNOG%5D)
 - [`FeatureData[ProteinSequence]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BProteinSequence%5D)
 - [`FeatureData[Taxonomy]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BTaxonomy%5D)
-- [`FeatureData[Sequence]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BSequence%5D) TODO
+- [`FeatureData[Sequence]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BSequence%5D)
 
 ### `GenomeData`
 TODO: Small description of `GenomeData` composite type. 
