@@ -32,6 +32,8 @@ Data organized by feature (e.g. MAGs, sequences, taxonomy).
 - [`FeatureData[ProteinSequence]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BProteinSequence%5D)
 - [`FeatureData[Taxonomy]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BTaxonomy%5D)
 - [`FeatureData[Sequence]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BSequence%5D)
+- [`FeatureData[Kraken2Outputs]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BKraken2Outputs%5D)
+- [`FeatureData[Kraken2Reports]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BKraken2Reports%5D)
 
 ### `GenomeData`
 - [`GenomeData[Loci]`](https://github.com/bokulich-lab/q2-moshpit/wiki/GenomeData%5BLoci%5D)
