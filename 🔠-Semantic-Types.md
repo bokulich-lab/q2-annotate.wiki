@@ -34,7 +34,6 @@ Data organized by feature (e.g. MAGs, sequences, taxonomy).
 - [`FeatureData[Sequence]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BSequence%5D)
 
 ### `GenomeData`
-TODO: Small description of `GenomeData` composite type. 
 - [`GenomeData[Loci]`](https://github.com/bokulich-lab/q2-moshpit/wiki/GenomeData%5BLoci%5D)
 - [`GenomeData[Genes]`](https://github.com/bokulich-lab/q2-moshpit/wiki/GenomeData%5BGenes%5D)
 - [`GenomeData[Proteins]`](https://github.com/bokulich-lab/q2-moshpit/wiki/GenomeData%5BProteins%5D)
@@ -44,7 +43,7 @@ TODO: Small description of `GenomeData` composite type.
 - [`FeatureTable[PresenceAbsence]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureTable%5BPresenceAbsence%5D)
 
 ### `ReferenceDB`
-Reference databases (needed to run several actions).
+Reference databases.
 
 - [`ReferenceDB[BuscoDB]`](https://github.com/bokulich-lab/q2-moshpit/wiki/ReferenceDB%5BBuscoDB%5D)
 - [`ReferenceDB[Diamond]`](https://github.com/bokulich-lab/q2-moshpit/wiki/ReferenceDB%5BDiamond%5D)
