@@ -126,7 +126,7 @@ qiime moshpit fetch-eggnog-db \
    --verbose
 ```
 
-Annotate the hits from the previous stage against the eggNOG database. 
+Annotate the hits from the previous stage against the eggNOG database with the [`eggnog-annotate`](https://github.com/bokulich-lab/q2-moshpit/wiki/eggnog%E2%80%90annotate) action.
 ```bash
 qiime moshpit eggnog-annotate \
    --i-eggnog-hits hits.qza \
