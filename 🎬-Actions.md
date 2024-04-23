@@ -19,6 +19,7 @@ The following actions perform some kind of analysis on the input data.
 |[`kraken2-to-features`](https://github.com/bokulich-lab/q2-moshpit/wiki/kraken2%E2%80%90to%E2%80%90features)|TODO|
 |[`kraken2-to-mag-features`](https://github.com/bokulich-lab/q2-moshpit/wiki/kraken2%E2%80%90to%E2%80%90mag%E2%80%90features)|TODO|
 |[`predict-genes-prodigal`](https://github.com/bokulich-lab/q2-moshpit/wiki/predict%E2%80%90genes%E2%80%90prodigal)|This action uses Prodigal for gene prediction.|
+|[`inspect-kraken2-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/inspect%E2%80%90kraken2%E2%80%90db)|Inspect a Kraken 2 database.|
 
 ### Build or Fetch Database Actions
 These actions fetch or build databases that will be used as input in other actions. 
@@ -34,7 +35,6 @@ These actions fetch or build databases that will be used as input in other actio
 |[`fetch-eggnog-proteins`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90eggnog%E2%80%90proteins)|Downloads eggNOG protein database.|
 |[`fetch-kaiju-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90kaiju%E2%80%90db)|Download Kaiju database.|
 |[`fetch-ncbi-taxonomy`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90ncbi%E2%80%90taxonomy)|Downloads NCBI reference taxonomy.|
-|[`inspect-kraken2-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/inspect%E2%80%90kraken2%E2%80%90db)|Inspect a Kraken 2 database.|
 
 ### Partition and Collate Actions
 #### Partition
