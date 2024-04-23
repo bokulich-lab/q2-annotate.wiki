@@ -27,7 +27,7 @@ data
 - Below we list actions in `q2-moshpit` that have this semantic type as output or input. 
 
 ### As Input
-- `qiime moshpit dereplicate-mags` # TODO: Link to md page
+- [`qiime moshpit dereplicate-mags`](https://github.com/bokulich-lab/q2-moshpit/wiki/dereplicate%E2%80%90mags)
 - [`qiime moshpit evaluate-busco`](https://github.com/bokulich-lab/q2-moshpit/wiki/evaluate%E2%80%90busco)
 
 ### As Output
