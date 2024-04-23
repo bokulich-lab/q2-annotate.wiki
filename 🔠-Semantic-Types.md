@@ -52,8 +52,8 @@ Reference databases (needed to run several actions).
 - [`ReferenceDB[EggnogProteinSequences]`](https://github.com/bokulich-lab/q2-moshpit/wiki/ReferenceDB%5BEggnogProteinSequences%5D)
 - [`ReferenceDB[NCBITaxonomy]`](https://github.com/bokulich-lab/q2-moshpit/wiki/ReferenceDB%5BNCBITaxonomy%5D)
 - [`KaijuDB`](https://github.com/bokulich-lab/q2-moshpit/wiki/KaijuDB)
-- [`BrackenDB`](https://github.com/bokulich-lab/q2-moshpit/wiki/BrackenDB) TODO
-- [`Kraken2DB`](https://github.com/bokulich-lab/q2-moshpit/wiki/Kraken2DB) TODO
+- [`BrackenDB`](https://github.com/bokulich-lab/q2-moshpit/wiki/BrackenDB)
+- [`Kraken2DB`](https://github.com/bokulich-lab/q2-moshpit/wiki/Kraken2DB)
 
 ### Varia
 - [`DistanceMatrix`](https://github.com/bokulich-lab/q2-moshpit/wiki/DistanceMatrix) TODO
