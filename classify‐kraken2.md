@@ -7,8 +7,8 @@ This method uses Kraken 2 to classify provided NGS reads or MAGs into taxonomic 
 - `kraken2_db` ([`Kraken2DB`](https://github.com/bokulich-lab/q2-moshpit/wiki/Kraken2DB)): Kraken 2 database.
 
 ### Outputs
-- `reports` ([`SampleData[Kraken2Reports]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BKraken2Reports%5D)): Reports produced by Kraken2.
-- `hits` ([`SampleData[Kraken2Outputs]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BKraken2Outputs%5D)): Output files produced by Kraken2.
+- `reports` ([`SampleData[Kraken2Reports]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BKraken2Reports%5D) `|` [`FeatureData[Kraken2Reports]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BKraken2Reports%5D)): Reports produced by Kraken2.
+- `hits` ([`SampleData[Kraken2Outputs]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BKraken2Outputs%5D) `|` [`FeatureData[Kraken2Outputs]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BKraken2Outputs%5D)): Output files produced by Kraken2.
 
 
 ## Example Use
