@@ -21,7 +21,7 @@ Before you proceed, make sure you have [mamba](https://mamba.readthedocs.io/en/l
 ```shell
 release=2024.2
 wget https://data.qiime2.org/distro/shotgun/qiime2-shotgun-$(release)-py38-osx-conda.yml
-conda env create -n qiime2-shotgun-2024.2 --file qiime2-shotgun-$(release)-py38-osx-conda.yml
+mamba env create -n qiime2-shotgun-2024.2 --file qiime2-shotgun-$(release)-py38-osx-conda.yml
 rm qiime2-shotgun-$(release)-py38-osx-conda.yml
 ```
 
