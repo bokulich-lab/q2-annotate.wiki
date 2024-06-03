@@ -19,19 +19,17 @@ You can find more information about the individual components in the respective 
 ## Installation   
 Before you proceed, make sure you have [mamba](https://mamba.readthedocs.io/en/latest/installation.html) available in your base environment. Then, to install all the required components, execute:   
 ```shell
-mamba create -yn q2-shotgun \
-    -c conda-forge -c bioconda -c https://packages.qiime2.org/qiime2/2023.5/tested -c defaults \
-    q2cli q2-assembly q2-moshpit q2-checkm
+release=2024.2
+wget https://data.qiime2.org/distro/shotgun/qiime2-shotgun-$(release)-py38-osx-conda.yml
+conda env create -n qiime2-shotgun-2024.2 --file qiime2-shotgun-$(release)-py38-osx-conda.yml
+rm qiime2-shotgun-$(release)-py38-osx-conda.yml
 ```
-There is an issue with QUAST which requires a (hopefully) temporary fix:
-```shell
-conda run -n q2-shotgun \
-    pip install --no-deps --force-reinstall git+https://github.com/misialq/quast.git@issue-230
-```
+
 This will create the _q2-shotgun_ QIIME 2 environment, which you can then activate by:   
 ```
-conda activate q2-shotgun
+mamba activate qiime2-shotgun-$(release)
 ```
+
 Once active, refresh cache (once) and see which plugins are available:   
 ```
 qiime dev refresh-cache
