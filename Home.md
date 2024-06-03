@@ -20,14 +20,14 @@ You can find more information about the individual components in the respective 
 Before you proceed, make sure you have [mamba](https://mamba.readthedocs.io/en/latest/installation.html) available in your base environment. Then, to install all the required components, execute:   
 ```shell
 release=2024.2
-wget https://data.qiime2.org/distro/shotgun/qiime2-shotgun-$(release)-py38-osx-conda.yml
-mamba env create -n qiime2-shotgun-2024.2 --file qiime2-shotgun-$(release)-py38-osx-conda.yml
-rm qiime2-shotgun-$(release)-py38-osx-conda.yml
+wget https://data.qiime2.org/distro/shotgun/qiime2-shotgun-"$release"-py38-osx-conda.yml
+mamba env create -n qiime2-shotgun-2024.2 --file qiime2-shotgun-"$release"-py38-osx-conda.yml
+rm qiime2-shotgun-"$release"-py38-osx-conda.yml
 ```
 
 This will create the _q2-shotgun_ QIIME 2 environment, which you can then activate by:   
 ```
-mamba activate qiime2-shotgun-$(release)
+mamba activate qiime2-shotgun-"$release"
 ```
 
 Once active, refresh cache (once) and see which plugins are available:   
