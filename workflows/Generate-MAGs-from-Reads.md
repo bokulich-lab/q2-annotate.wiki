@@ -52,7 +52,6 @@ qiime assembly assemble-megahit \
 qiime assembly evaluate-contigs \
   --i-contigs contigs.qza \
   --p-min-contig 1000 \
-  --p-threads 8 \
   --o-visualization contigs.qzv \
   --verbose
 ```
