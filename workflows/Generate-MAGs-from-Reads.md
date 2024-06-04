@@ -81,7 +81,7 @@ qiime assembly index-contigs \
 Next, we will generate a reads-to-contigs alignment map using the `map-reads-to-contigs` action from 
 [q2-assembly](https://github.com/bokulich-lab/q2-assembly):
 
-> Estimated runtime: 1.5 minutes
+> Estimated runtime: 7 minutes
 
 ```shell
 qiime assembly map-reads-to-contigs \
