@@ -71,7 +71,7 @@ plugin:
 ```shell
 qiime assembly index-contigs \
   --i-contigs contigs.qza \
-  --p-threads 8 \
+  --p-threads 7 \
   --p-seed 100 \
   --o-index contigs-index.qza \
   --verbose
@@ -87,7 +87,7 @@ Next, we will generate a reads-to-contigs alignment map using the `map-reads-to-
 qiime assembly map-reads-to-contigs \
   --i-indexed-contigs contigs-index.qza \
   --i-reads reads/reads.qza \
-  --p-threads 8 \
+  --p-threads 7 \
   --p-seed 100 \
   --o-alignment-map reads-to-contigs-aln.qza \
   --verbose
@@ -103,7 +103,7 @@ Finally, we are ready to perform contig binning using [MetaBAT2](https://peerj.c
 qiime moshpit bin-contigs-metabat \
   --i-contigs contigs.qza \
   --i-alignment-maps reads-to-contigs-aln.qza \
-  --p-num-threads 8 \
+  --p-num-threads 7 \
   --p-seed 100 \
   --o-mags mags.qza \
   --verbose
