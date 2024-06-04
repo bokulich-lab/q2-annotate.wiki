@@ -97,7 +97,7 @@ qiime assembly map-reads-to-contigs \
 Finally, we are ready to perform contig binning using [MetaBAT2](https://peerj.com/articles/7359/) through the [`bin-contigs-metabat`](./bin-contigs-metabat.md) action from 
 [q2-moshpit](https://github.com/bokulich-lab/q2-moshpit):
 
-> Estimated runtime: 30 seconds
+> Estimated runtime: 3 minutes
 
 ```shell
 qiime moshpit bin-contigs-metabat \
@@ -106,6 +106,8 @@ qiime moshpit bin-contigs-metabat \
   --p-num-threads 7 \
   --p-seed 100 \
   --o-mags mags.qza \
+  --o-contig-map map.qza \
+  --o-unbinned-contigs unbinned.qza \
   --verbose
 ```
 
