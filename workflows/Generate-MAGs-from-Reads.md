@@ -46,7 +46,7 @@ qiime assembly assemble-megahit \
 ```
 
 ### Contig QC
-> Estimated runtime: 7 minutes
+> Estimated runtime: 40 minutes
 
 ```shell
 qiime assembly evaluate-contigs \
