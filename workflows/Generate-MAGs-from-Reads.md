@@ -1,6 +1,6 @@
 In this tutorial we will be transforming raw sequencing reads into Metagenome-Assembled Genomes (MAGs) using Qiime2. Before you start make sure you have a working virtual environment (instructions available [here](../Home#installation)).
 
-> Approximate runtime:  6 hours and 43 minutes
+> Approximate runtime:  5 hours
 
 ## Simulating Reads
 We will not be using any real data in this tutorial but instead will simulate a small dataset based on a set of genomes of known origin. However, feel free to skip this step if you have some read data you would like to apply this workflow to. Check out [Qiime2 documentation](https://docs.qiime2.org/2024.2/tutorials/importing/#:~:text=files%20is%2033.-,PairedEndFastqManifestPhred64V2,-%C2%B6) to find out how to import your reads into Qiime.
