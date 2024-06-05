@@ -18,6 +18,7 @@ You must choose whether to download the complete Diamond reference database, onl
 Use the [`fetch-diamond-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90diamond%E2%80%90db) action to download and save the full Diamond reference database. 
 > ⚠️ At least 18 GB of free storage space is required to run this
   action.
+> Runtime: 17 minutes
 ```bash
 qiime moshpit fetch-diamond-db \
    --o-diamond-db diamond_db.qza
