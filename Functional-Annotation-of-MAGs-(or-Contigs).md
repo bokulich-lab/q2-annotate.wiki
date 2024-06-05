@@ -85,10 +85,6 @@ qiime moshpit build-custom-diamond-db \
 <details><summary><h3>Create a HMMER Database</h3></summary>
 TODO
 </details>
-
-<details><summary><h3>Create a MMseqs2 Database</h3></summary>
-TODO
-</details>
 </details>
 
 <details><summary><h2>2. Searching for Homologues</h2></summary>
@@ -109,10 +105,6 @@ qiime moshpit eggnog-diamond-search \
 </details>
 
 <details><summary><h3>HMMER Search</h3></summary>
-TODO
-</details>
-
-<details><summary><h3>MMseqs2 Search</h3></summary>
 TODO
 </details>
 </details>
