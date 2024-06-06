@@ -30,6 +30,11 @@ This will create the _q2-shotgun_ QIIME 2 environment, which you can then activa
 mamba activate qiime2-shotgun-"$release"
 ```
 
+There is an issue with QUAST which requires a (hopefully) temporary fix:
+```
+pip install --no-deps --force-reinstall git+https://github.com/misialq/quast.git@issue-230
+```
+
 Once active, refresh cache (once) and see which plugins are available:   
 ```
 qiime dev refresh-cache
