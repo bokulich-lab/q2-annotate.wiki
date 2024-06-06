@@ -100,6 +100,9 @@ qiime moshpit eggnog-diamond-search \
    --i-diamond-db diamond_db.qza \
    --o-eggnog-hits hits.qza \
    --o-table table.qza \
+   --parallel \
+   --p-num-partitions 5 \
+   --p-num-cpus 7 \
    --verbose
 ```
 </details>
