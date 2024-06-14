@@ -8,9 +8,7 @@ First, we need to download the busco database. We can do so using the [`fetch-bu
 > Estimated runtime: 45 minutes
 ```shell
 qiime moshpit fetch-busco-db \
-  --p-virus False \
   --p-prok True \ 
-  --p-euk False \
   --o-busco-db busco_prok_db.qza \
   --verbose
 ```
