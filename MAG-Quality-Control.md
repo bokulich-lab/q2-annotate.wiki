@@ -25,7 +25,7 @@ qiime moshpit evaluate-busco \
    --p-lineage-dataset bacteria_odb10 \
    --p-num-partitions 5 \
    --parallel \
-   --verbose \
+   --verbose
 ```
 
 ## Evaluate MAGs with CheckM
