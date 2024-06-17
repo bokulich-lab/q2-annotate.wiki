@@ -18,12 +18,14 @@ Then we can run busco using the [`evaluate-busco`](https://github.com/bokulich-l
 > Estimated runtime: 1.5 minutes
 ```shell
 qiime moshpit evaluate-busco \
-  --i-bins mags.qza \
-  --i-busco-db busco_prok_db.qza \
-  --p-lineage-dataset bacteria_odb10 \
-  --p-cpu 6 \
-  --o-visualization busco.qzv \
-  --verbose
+   --i-bins mags.qza \
+   --i-busco-db busco_prok_db.qza \
+   --o-visualization mags.qzv \
+   --o-results-table results.qza \
+   --p-lineage-dataset bacteria_odb10 \
+   --p-num-partitions 5 \
+   --parallel \
+   --verbose \
 ```
 
 ## Evaluate MAGs with CheckM
