@@ -52,13 +52,11 @@ data
 ## Where to find `ProfileHMM[MultipleProtein]`
 - The [Functional Annotation of MAGs (or Contigs)](https://github.com/bokulich-lab/q2-moshpit/wiki/Functional-Annotation-of-MAGs-(or-Contigs)) tutorial.
 
-Actions that produce or take `ProfileHMM[MultipleProtein]` artifacts:
+Actions that use `ProfileHMM[MultipleProtein]` artifacts:
 
 ### As Output
 - [`fetch‐eggnog‐hmmer‐db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90eggnog%E2%80%90hmmer%E2%80%90db)
 
-### As Input
-- [`eggnog-hmmer-search`](https://github.com/bokulich-lab/q2-moshpit/wiki/eggnog%E2%80%90hmmer%E2%80%90search)
 
 
 
