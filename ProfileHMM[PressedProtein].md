@@ -35,7 +35,7 @@ data
 ## Where to find `ProfileHMM[PressedProtein]`
 - The [Functional Annotation of MAGs (or Contigs)](https://github.com/bokulich-lab/q2-moshpit/wiki/Functional-Annotation-of-MAGs-(or-Contigs)) tutorial.
 
-Actions that produce or take `ProfileHMM[PressedProtein]` artifacts:
+Actions that use `ProfileHMM[PressedProtein]` artifacts:
 
 ### As Output
 - [`fetch‐eggnog‐hmmer‐db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90eggnog%E2%80%90hmmer%E2%80%90db)
