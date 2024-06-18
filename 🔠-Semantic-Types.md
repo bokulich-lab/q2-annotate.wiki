@@ -56,6 +56,13 @@ Reference databases.
 - [`BrackenDB`](https://github.com/bokulich-lab/q2-moshpit/wiki/BrackenDB)
 - [`Kraken2DB`](https://github.com/bokulich-lab/q2-moshpit/wiki/Kraken2DB)
 
+### `ProfileHMM`
+Profile hidden Markov Models for protein sequences.
+
+- [`ProfileHMM[MultipleProtein]`](https://github.com/bokulich-lab/q2-moshpit/wiki/ProfileHMM%5BMultipleProtein%5D)
+- [`ProfileHMM[PressedProtein]`](https://github.com/bokulich-lab/q2-moshpit/wiki/ProfileHMM%5BPressedProtein%5D)
+
 ### Varia
 - [`DistanceMatrix`](https://github.com/bokulich-lab/q2-moshpit/wiki/DistanceMatrix)
 - [`Kraken2DBReport`](https://github.com/bokulich-lab/q2-moshpit/wiki/Kraken2DBReport)
+- [`EggnogHmmerIdmap`](https://github.com/bokulich-lab/q2-moshpit/wiki/EggnogHmmerIdmap)
