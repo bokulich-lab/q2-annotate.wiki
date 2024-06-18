@@ -1,6 +1,6 @@
 A collection of profile Hidden Markov Models for amino acid sequences in binary format and indexed.
 
-The <hmmfile>.h3m file contains the profile HMMs and their annotation in a binary format. The <hmmfile>.h3i file is an SSI index for the <hmmfile>.h3m file.  The <hmmfile>.h3f file contains precomputed data structures for the fast heuristic filter (the MSV filter).  The <hmmfile>.h3p file contains precomputed data structures for the rest of each profile.
+The hmmfile.h3m file contains the profile HMMs and their annotation in a binary format. The hmmfile.h3i file is an SSI index for the hmmfile.h3m file.  The hmmfile.h3f file contains precomputed data structures for the fast heuristic filter (the MSV filter).  The hmmfile.h3p file contains precomputed data structures for the rest of each profile.
 
 ## Artifact Format
 ```python
