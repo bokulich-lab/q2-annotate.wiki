@@ -9,10 +9,10 @@ None.
 - `taxon-id` (int): Taxon ID number.
 
 ## Outputs
-- `idmap` (EggnogHmmerIdmap % Properties('eggnog')): List of protein families in `hmm-db`.
-- `hmm-db `(ProfileHMM[MultipleProtein] % Properties('eggnog')): Collection of Profile HMMs.
-- `pressed-hmm-db` (ProfileHMM[PressedProtein] % Properties('eggnog')): Collection of Profile HMMs in binary format and indexed.                                    
-- `fastas` ([GenomeData[Proteins]](https://github.com/bokulich-lab/q2-moshpit/wiki/GenomeData%5BProteins%5D) % Properties('eggnog')): Seed alignments for the protein families in `hmm-db`.
+- `idmap` ([`EggnogHmmerIdmap`](https://github.com/bokulich-lab/q2-moshpit/wiki/EggnogHmmerIdmap) `% Properties('eggnog')`): List of protein families in `hmm-db`.
+- `hmm-db `([`ProfileHMM[MultipleProtein]`](https://github.com/bokulich-lab/q2-moshpit/wiki/ProfileHMM%5BMultipleProtein%5D) `% Properties('eggnog')`): Collection of Profile HMMs.
+- `pressed-hmm-db` ([`ProfileHMM[PressedProtein]`](https://github.com/bokulich-lab/q2-moshpit/wiki/ProfileHMM%5BPressedProtein%5D) `% Properties('eggnog')`): Collection of Profile HMMs in binary format and indexed.                                    
+- `fastas` ([`GenomeData[Proteins]`](https://github.com/bokulich-lab/q2-moshpit/wiki/GenomeData%5BProteins%5D) `% Properties('eggnog')`): Seed alignments for the protein families in `hmm-db`.
 
 
 ## Citation
