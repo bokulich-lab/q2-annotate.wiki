@@ -3,7 +3,9 @@ Find homolog sequences in contigs or MAGs against a HMMER reference database.
 
 ### Inputs
 - `sequences` ([`SampleData[Contigs]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BContigs%5D) | [`FeatureData[MAG]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureData%5BMAG%5D)): MAGs or contigs to search for homolog sequences against a Diamond database.
-- `diamond-db` ([`ReferenceDB[Diamond]`](https://github.com/bokulich-lab/q2-moshpit/wiki/ReferenceDB%5BDiamond%5D)):  Diamond reference database.
+- `idmap` ([`EggnogHmmerIdmap`](https://github.com/bokulich-lab/q2-moshpit/wiki/EggnogHmmerIdmap) `% Properties('eggnog')`): List of protein families in `hmm-db`.
+- `pressed-hmm-db` ([`ProfileHMM[PressedProtein]`](https://github.com/bokulich-lab/q2-moshpit/wiki/ProfileHMM%5BPressedProtein%5D) `% Properties('eggnog')`): Collection of Profile HMMs in binary format and indexed.                                    
+- `fastas` ([`GenomeData[Proteins]`](https://github.com/bokulich-lab/q2-moshpit/wiki/GenomeData%5BProteins%5D) `% Properties('eggnog')`): Seed alignments for the protein families in `hmm-db`.
 
 ### Outputs
 - `eggnog-hits` ([`SampleData[BLAST6]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BBLAST6%5D)): Predicted hits. For each FASTA file in the input, a table is generated where every row is a hit (a predicted homolog) and columns are information about that specific hit/alignment. These tables or table, depending on whether there are multiple fasta files in the input, are all contained in this output artifact. For more information about these tables take a look at the [Diamond documentation](https://github.com/bbuchfink/diamond/wiki/1.-Tutorial#:~:text=The%20file%20is,Smith%20Waterman%20alignments.).
@@ -11,12 +13,16 @@ Find homolog sequences in contigs or MAGs against a HMMER reference database.
 
 ## Example Use
 ```bash
-qiime moshpit eggnog-diamond-search \
+qiime moshpit eggnog-hmmer-search \
+   --i-fastas hmmr_db_2/fastas.qza \
+   --i-idmap hmmr_db_2/idmap.qza \
+   --i-pressed-hmm-db hmmr_db_2/pressed_hmm_db.qza \
    --i-sequences mags.qza \
-   --i-diamond-db diamond_db.qza \
    --o-eggnog-hits hits.qza \
    --o-table table.qza \
-   --verbose
+   --p-num-partitions 4 \
+   --parallel \
+   --verbose 
 ```
 
 ## Tutorials
@@ -26,28 +32,14 @@ List of tutorials that involve this action.
 
 ## Links to Relevant Resources
 - [eggnog-mapper](https://github.com/eggnogdb/eggnog-mapper)
-- [Diamond](https://github.com/bbuchfink/diamond)
+- [HMMER](http://hmmer.org/)
 
 ## Citation
 ```
-@article{key0,
- author = {Buchfink, Benjamin and Reuter, Klaus and Drost, Hajk-Georg},
- copyright = {2021 The Author(s)},
- doi = {10.1038/s41592-021-01101-x},
- issn = {1548-7105},
- journal = {Nature Methods},
- keywords = {Computational biology and bioinformatics, Genome informatics, Genomic analysis, Sequencing, Software},
- language = {en},
- month = {April},
- note = {Number: 4},
- number = {4},
- pages = {366--368},
- publisher = {Nature Publishing Group},
- title = {Sensitive protein alignments at tree-of-life scale using DIAMOND},
- url = {https://www.nature.com/articles/s41592-021-01101-x},
- urldate = {2023-12-01},
- volume = {18},
- year = {2021}
+@misc{key0,
+ title = {HMMER},
+ url = {http://hmmer.org/},
+ urldate = {2024-05-22}
 }
 
 @article{key1,
