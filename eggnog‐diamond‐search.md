@@ -7,7 +7,7 @@ Find homolog sequences in contigs or MAGs against a Diamond reference database.
 
 ### Outputs
 - `eggnog-hits` ([`SampleData[BLAST6]`](https://github.com/bokulich-lab/q2-moshpit/wiki/SampleData%5BBLAST6%5D)): Predicted hits. For each FASTA file in the input, a table is generated where every row is a hit (a predicted homolog) and columns are information about that specific hit/alignment. These tables or table, depending on whether there are multiple fasta files in the input, are all contained in this output artifact. For more information about these tables take a look at the [Diamond documentation](https://github.com/bbuchfink/diamond/wiki/1.-Tutorial#:~:text=The%20file%20is,Smith%20Waterman%20alignments.).
-- `table` ([`FeatureTable[Frequency]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureTable%5BFrequency%5D)): TODO
+- `table` ([`FeatureTable[Frequency]`](https://github.com/bokulich-lab/q2-moshpit/wiki/FeatureTable%5BFrequency%5D)): Feature table with counts of orthologs per sample/MAG.
 
 ## Example Use
 ```bash
