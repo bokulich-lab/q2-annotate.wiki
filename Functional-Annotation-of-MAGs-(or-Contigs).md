@@ -86,6 +86,8 @@ qiime moshpit build-custom-diamond-db \
 
 Use the `fetch-eggnog-hmmer-db`(TODO: page and link to action) action to construct a HMMER database for a specific taxon. The --p-taxon-id parameter specifies the taxon ID number for which to build the database (here 2 = Bacteria).
 
+> ⚠️ At least 80 GB of free storage space is required to run this action. Runtime: TODO
+
 ```bash
 qiime moshpit fetch-eggnog-hmmer-db \
    --p-taxon-id 2 \
