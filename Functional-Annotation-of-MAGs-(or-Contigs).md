@@ -84,7 +84,7 @@ qiime moshpit build-custom-diamond-db \
 
 <details><summary><h3>Create a HMMER Database</h3></summary>
 
-Use the `fetch-eggnog-hmmer-db`(TODO: page and link to action) action to construct a HMMER database for a specific taxon. The --p-taxon-id parameter specifies the taxon ID number for which to build the database (here 2 = Bacteria).
+Use the [`fetch-eggnog-hmmer-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90eggnog%E2%80%90hmmer%E2%80%90db) action to construct a HMMER database for a specific taxon. The --p-taxon-id parameter specifies the taxon ID number for which to build the database (here 2 = Bacteria).
 
 > ⚠️ At least 80 GB of free storage space is required to run this action. Runtime: TODO
 
@@ -120,7 +120,7 @@ qiime moshpit eggnog-diamond-search \
 
 <details><summary><h3>HMMER Search</h3></summary>
 
-Search for homologues in your MAGs or contigs by comparing them againas a HMMER database. Do this by using the [`eggnog-hmmer-search`](TODO) (TODO: page and link to action) action.
+Search for homologues in your MAGs or contigs by comparing them againas a HMMER database. Do this by using the [`eggnog-hmmer-search`](https://github.com/bokulich-lab/q2-moshpit/wiki/eggnog%E2%80%90hmmer%E2%80%90search) action.
 ```bash
 qiime moshpit eggnog-hmmer-search \
    --i-fastas hmmr_db_2/fastas.qza \
