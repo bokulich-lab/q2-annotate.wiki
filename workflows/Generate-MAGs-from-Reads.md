@@ -9,7 +9,7 @@ To simulate reads, we can use the `generate-reads` command from the [q2-assembly
 We can specify how many samples should be generated with home many reads, and which abundance distributions. 
 For now, let's simulate 3 samples with 20000 reads (uniform abundance distribution for 3 random genomes):
 
-> Estimated runtime: 34 minutes
+> Estimated runtime: 2 minutes
 
 ```shell
 # Download genomes
