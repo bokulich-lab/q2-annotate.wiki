@@ -13,7 +13,7 @@ Homologs can be found by comparing sequences to reference databases (e.g. [Diamo
 <details><summary><h3>Create a Diamond Database</h3></summary>
 You must choose whether to download the complete Diamond reference database, only a portion of it (i.e. for a given taxon), or whether to create a custom database from user-provided protein sequences.  
 
-<details><summary><h4>Download the Full Database (All Taxa)</h4></summary>
+<details><summary><h4>Download the Full Database (All Taxa) (✅ runs)</h4></summary>
 
 Use the [`fetch-diamond-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90diamond%E2%80%90db) action to download and save the full Diamond reference database. 
 > ⚠️ At least 18 GB of free storage space is required to run this
@@ -101,9 +101,9 @@ qiime moshpit fetch-eggnog-hmmer-db \
 <details><summary><h2>2. Searching for Homologues</h2></summary>
 Search for hologosues by checking your sequences against a reference database. 
 
-<details><summary><h3>Diamond Search</h3></summary>
+<details><summary><h3>Diamond Search (✅ runs)</h3></summary>
 
-Search for homologues in your MAGs or contigs by comparing them againas a Diamond database. Do this by using the [`eggnog-diamond-search`](https://github.com/bokulich-lab/q2-moshpit/wiki/eggnog%E2%80%90diamond%E2%80%90search) action.
+Search for homologs in your MAGs or contigs by comparing them against a Diamond database. Do this by using the [`eggnog-diamond-search`](https://github.com/bokulich-lab/q2-moshpit/wiki/eggnog%E2%80%90diamond%E2%80%90search) action.
 
 ```bash
 qiime moshpit eggnog-diamond-search \
@@ -120,7 +120,7 @@ qiime moshpit eggnog-diamond-search \
 
 <details><summary><h3>HMMER Search</h3></summary>
 
-Search for homologues in your MAGs or contigs by comparing them againas a HMMER database. Do this by using the [`eggnog-hmmer-search`](https://github.com/bokulich-lab/q2-moshpit/wiki/eggnog%E2%80%90hmmer%E2%80%90search) action.
+Search for homologs in your MAGs or contigs by comparing them against a HMMER database. Do this by using the [`eggnog-hmmer-search`](https://github.com/bokulich-lab/q2-moshpit/wiki/eggnog%E2%80%90hmmer%E2%80%90search) action.
 ```bash
 qiime moshpit eggnog-hmmer-search \
    --i-fastas hmmr_db_2/fastas.qza \
