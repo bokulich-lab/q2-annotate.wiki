@@ -66,7 +66,7 @@ We begin by generating a Bowtie2 index of the assembled contigs. This can be
 achieved by using the `index-contigs` action from the [q2-assembly](https://github.com/bokulich-lab/q2-assembly) 
 plugin:
 
-> Estimated runtime: 1 minutes
+> Estimated runtime: 60 seconds
 
 ```shell
 qiime assembly index-contigs \
