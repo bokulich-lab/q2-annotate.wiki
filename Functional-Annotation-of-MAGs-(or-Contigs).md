@@ -82,7 +82,7 @@ qiime moshpit build-custom-diamond-db \
 
 </details>
 
-<details><summary><h3>Create a HMMER Database</h3></summary>
+<details><summary><h3>Create a HMMER Database (runs ✅)</h3></summary>
 
 Use the [`fetch-eggnog-hmmer-db`](https://github.com/bokulich-lab/q2-moshpit/wiki/fetch%E2%80%90eggnog%E2%80%90hmmer%E2%80%90db) action to construct a HMMER database for a specific taxon. The --p-taxon-id parameter specifies the taxon ID number for which to build the database (here 2 = Bacteria).
 
@@ -90,8 +90,8 @@ Use the [`fetch-eggnog-hmmer-db`](https://github.com/bokulich-lab/q2-moshpit/wik
 
 ```bash
 qiime moshpit fetch-eggnog-hmmer-db \
-   --p-taxon-id 2 \
-   --output-dir hmmr_db_2 \
+   --p-taxon-id 1100069 \
+   --output-dir hmmr_db_1100069 \
    --verbose
 ```
 
