@@ -19,10 +19,10 @@ curl -L -o genomes.qza https://github.com/bokulich-lab/q2-moshpit/wiki/genomes.q
 # Simulate reads
 qiime assembly generate-reads \
   --i-genomes genomes.qza \
-  --p-sample-names sample{1,2,3,4,5} \
-  --p-n-reads 1000000 \
+  --p-sample-names sample{1,2} \
+  --p-n-reads 100000 \
   --p-abundance uniform \
-  --p-n-genomes 5 \
+  --p-n-genomes 2 \
   --p-cpus 7 \
   --output-dir reads \
   --verbose
