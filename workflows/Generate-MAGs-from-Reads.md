@@ -9,7 +9,7 @@ To simulate reads, we can use the `generate-reads` command from the [q2-assembly
 We can specify how many samples should be generated with home many reads, and which abundance distributions. 
 For now, let's simulate 3 samples with 20000 reads (uniform abundance distribution for 3 random genomes):
 
-> Estimated runtime: 2 minutes
+> Estimated runtime: 45 minutes
 
 ```shell
 # Download genomes
@@ -20,9 +20,9 @@ curl -L -o genomes.qza https://github.com/bokulich-lab/q2-moshpit/wiki/genomes.q
 qiime assembly generate-reads \
   --i-genomes genomes.qza \
   --p-sample-names sample{1,2} \
-  --p-n-reads 100000 \
+  --p-n-reads 500000 \
   --p-abundance uniform \
-  --p-n-genomes 2 \
+  --p-n-genomes 5 \
   --p-cpus 7 \
   --output-dir reads \
   --verbose
@@ -33,7 +33,7 @@ qiime assembly generate-reads \
 We can use the simulated reads to perform metagenome assembly. There are two assemblers available in the [q2-assembly](https://github.com/bokulich-lab/q2-assembly)
 plugin: we will use the `MEGAHIT` assembler in this tutorial - feel free to try out the `MetaSPAdes` assembler though.
 
-> Estimated runtime: 4.5 minutes
+> Estimated runtime: 60 minutes
 
 ```shell
 qiime assembly assemble-megahit \
@@ -41,17 +41,17 @@ qiime assembly assemble-megahit \
   --p-presets meta-sensitive \
   --o-contigs contigs.qza \
   --verbose \
-  --p-num-partitions 2 \
+  --p-num-partitions 3 \
   --parallel
 ```
 
 ### Contig QC
-> Estimated runtime: 40 minutes
+> Estimated runtime: 6 minutes
 
 ```shell
 qiime assembly evaluate-contigs \
   --i-contigs contigs.qza \
-  --p-min-contig 1000 \
+  --p-min-contig 100 \
   --o-visualization contigs.qzv \
   --verbose
 ```
@@ -66,7 +66,7 @@ We begin by generating a Bowtie2 index of the assembled contigs. This can be
 achieved by using the `index-contigs` action from the [q2-assembly](https://github.com/bokulich-lab/q2-assembly) 
 plugin:
 
-> Estimated runtime: 1 minute 45 seconds
+> Estimated runtime: 1 minutes
 
 ```shell
 qiime assembly index-contigs \
@@ -81,7 +81,7 @@ qiime assembly index-contigs \
 Next, we will generate a reads-to-contigs alignment map using the `map-reads-to-contigs` action from 
 [q2-assembly](https://github.com/bokulich-lab/q2-assembly):
 
-> Estimated runtime: 7 minutes
+> Estimated runtime: 60 seconds
 
 ```shell
 qiime assembly map-reads-to-contigs \
@@ -97,7 +97,7 @@ qiime assembly map-reads-to-contigs \
 Finally, we are ready to perform contig binning using [MetaBAT2](https://peerj.com/articles/7359/) through the [`bin-contigs-metabat`](./bin-contigs-metabat.md) action from 
 [q2-moshpit](https://github.com/bokulich-lab/q2-moshpit):
 
-> Estimated runtime: 3 minutes
+> Estimated runtime: 60 seconds
 
 ```shell
 qiime moshpit bin-contigs-metabat \
